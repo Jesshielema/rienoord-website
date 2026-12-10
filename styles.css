@@ -2097,3 +2097,10 @@ textarea::placeholder{
     padding:0;
   }
 }
+
+/* SEO: langere H1 in hero + leesbare lijsten in content */
+.hero-copy h1.hero-title-seo{font-size:46px;line-height:1.15}
+.page ol,.page ul.content-list{margin:0 0 var(--spacing-lg) 1.25rem;line-height:1.7}
+.page ol li,.page ul.content-list li{margin-bottom:var(--spacing-xs)}
+@media (max-width:900px){.hero-copy h1.hero-title-seo{font-size:2rem}}
+@media (max-width:480px){.hero-copy h1.hero-title-seo{font-size:1.6rem}}

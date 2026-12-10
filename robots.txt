@@ -1,6 +1,41 @@
 # robots.txt voor RI&E Noord
 User-agent: *
 Allow: /
+Disallow: /bedankt.html
+Disallow: /success.html
 
-# Sitemap locatie
-Sitemap: https://rienoord.netlify.app/sitemap.xml
+# AI-zoekmachines en assistenten expliciet toestaan
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://rienoord.nl/sitemap.xml

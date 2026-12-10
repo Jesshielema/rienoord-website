@@ -52,3 +52,10 @@
   from = "/rie-noord"
   to = "/index.html"
   status = 301
+
+# Stuur het oude netlify.app-adres door naar het echte domein
+[[redirects]]
+  from = "https://rienoord.netlify.app/*"
+  to = "https://rienoord.nl/:splat"
+  status = 301
+  force = true

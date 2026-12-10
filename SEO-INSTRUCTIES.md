@@ -5,11 +5,11 @@
 ### 1. Google Search Console Instellen (BELANGRIJK!)
 1. Ga naar: https://search.google.com/search-console
 2. Klik op "Property toevoegen"
-3. Voer in: `https://rienoord.netlify.app`
+3. Voer in: `https://rienoord.nl`
 4. Kies verificatiemethode: "HTML-tag"
 5. Kopieer de meta tag en voeg toe aan `<head>` van index.html
 6. Klik "Verifiëren"
-7. Submit de sitemap: `https://rienoord.netlify.app/sitemap.xml`
+7. Submit de sitemap: `https://rienoord.nl/sitemap.xml`
 
 ### 2. Google My Business (Lokale SEO)
 1. Ga naar: https://business.google.com
@@ -19,7 +19,7 @@
    - Categorie: Arbeidsveiligheidsconsultant / Bedrijfsadviesbureau
    - Adres: (jouw bedrijfsadres)
    - Telefoonnummer
-   - Website: https://rienoord.netlify.app
+   - Website: https://rienoord.nl
    - Openingstijden: Ma-Vr 09:00-17:00
 4. Voeg foto's toe van je werk
 5. Vraag klanten om reviews achter te laten
