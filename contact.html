@@ -15,139 +15,120 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="images/logo.png" />
     <link rel="apple-touch-icon" href="images/logo.png" />
-    <link rel="icon" type="image/png" href="images/logo.png" />
-    <link rel="apple-touch-icon" href="images/logo.png" />
     
     <!-- SEO Meta Tags -->
-    <title>Contact RI&E Noord | Offerte Aanvragen | Binnen 24u reactie uit Groningen</title>
-    <meta name="description" content="Neem contact op met RI&E Noord ✓ Binnen 24u reactie ✓ Gratis offerte op maat ✓ Bereikbaar via telefoon, e-mail & contactformulier ✓ Advies zonder verplichtingen" />
+    <title>Contact RI&E Noord | Vrijblijvend een offerte aanvragen</title>
+    <meta name="description" content="Neem contact op met RI&E Noord voor uw risico-inventarisatie en -evaluatie. Binnen 2 werkdagen reactie en een vrijblijvende offerte op maat." />
     <meta name="keywords" content="RI&E offerte, RI&E contact Groningen, arbo adviseur contact, RI&E aanvragen, RI&E Noord bereikbaar, offerte risico inventarisatie" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://rienoord.nl/contact.html" />
     
     <!-- Open Graph -->
-    <meta property="og:title" content="Contact RI&E Noord | Gratis Offerte Aanvragen" />
-    <meta property="og:description" content="Binnen 24u reactie op uw aanvraag. Offerte op maat voor uw RI&E rapport." />
+    <meta property="og:title" content="Contact RI&E Noord | Vrijblijvend een offerte aanvragen" />
+    <meta property="og:description" content="Binnen 2 werkdagen reactie op uw aanvraag. Vrijblijvende offerte op maat voor uw RI&E." />
     <meta property="og:url" content="https://rienoord.nl/contact.html" />
     <meta property="og:type" content="website" />
-    
-    <link rel="stylesheet" href="styles.css?v=6" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=1" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="index.html" class="brand"><img src="images/logo.png" alt="RI&E Noord" class="logo-img"/></a>
-        <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toon navigatie"><span class="hamburger"></span></button>
-        <nav id="primary-nav" class="primary-nav">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="rie.html">RI&amp;E</a></li>
-            <li><a href="over-ons.html">Over ons</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+  <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
+  <header class="rn-header">
+    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo.png" alt="RI&amp;E Noord" width="50" height="40" /></a>
+    <nav class="rn-nav" aria-label="Hoofdmenu">
+      <a href="index.html">Home</a>
+      <a href="rie-groningen.html">RI&amp;E</a>
+      <a href="over-ons.html">Over mij</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking</a></div>
+  </header>
 
-    <main>
-      <section class="page-header">
-        <div class="container">
-          <h1>Contact</h1>
-          <p>Heeft u vragen over RI&amp;E of wilt u een vrijblijvende offerte? 
-            Vul het formulier in en we nemen binnen 2 werkdagen contact met u op.</p>
-        </div>
-      </section>
+  <main id="inhoud">
+    <section class="rn-paginakop">
+      <h1>Contact</h1>
+      <p class="intro">Heeft u vragen over de RI&amp;E of wilt u een vrijblijvende offerte? Vul het formulier in, dan neem ik binnen 2 werkdagen contact met u op.</p>
+    </section>
 
-      <section class="container page">
-        <div class="contact-page">
-          <div class="contact-info-box">
-            <h3>Direct contact</h3>
-            <p><strong>E-mail:</strong> <a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a><br />
-               <strong>Bereikbaar:</strong> Ma-Vr 09:00-17:00<br />
-          </div>
-
-        <form 
-          id="contactForm" 
-          name="contact" 
-          method="POST" 
-          action="/success.html"
-          data-netlify="true"
-          data-netlify-honeypot="bot-field"
-          class="contact-form">
-          
-          <!-- Netlify spam protection -->
+    <section class="rn-sectie rn-sectie-zacht">
+      <h2 class="kop-1">Plan een kennismaking</h2>
+      <div class="rn-contact">
+        <form id="contactForm" name="contact" method="POST" action="/success.html" data-netlify="true" data-netlify-honeypot="bot-field" class="rn-form">
           <input type="hidden" name="form-name" value="contact" />
-          <p style="display:none;">
-            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+          <p class="rn-verborgen">
+            <label>Niet invullen: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
           </p>
-
-          <div class="form-row">
+          <div class="rn-veld">
             <label for="companyName">Bedrijfsnaam</label>
-            <input id="companyName" name="bedrijfsnaam" type="text" placeholder="Uw bedrijfsnaam" />
+            <input id="companyName" name="bedrijfsnaam" type="text" placeholder="Uw bedrijfsnaam" autocomplete="organization" />
           </div>
-
-          <div class="form-row">
+          <div class="rn-veld">
             <label for="name">Naam*</label>
-            <input id="name" name="naam" type="text" placeholder="Voor- en achternaam" required />
+            <input id="name" name="naam" type="text" placeholder="Voor- en achternaam" autocomplete="name" required />
           </div>
-
-          <div class="form-row">
+          <div class="rn-veld">
             <label for="email">E-mailadres*</label>
-            <input id="email" name="email" type="email" placeholder="uw.email@bedrijf.nl" required />
+            <input id="email" name="email" type="email" placeholder="uw.email@bedrijf.nl" autocomplete="email" required />
           </div>
-
-          <div class="form-row">
+          <div class="rn-veld">
             <label for="phone">Telefoonnummer*</label>
-            <input id="phone" name="telefoonnummer" type="tel" placeholder="06 12345678" required />
+            <input id="phone" name="telefoonnummer" type="tel" placeholder="06 12345678" autocomplete="tel" required />
           </div>
-
-          <div class="form-row">
+          <div class="rn-veld">
             <label for="subject">Onderwerp of interessegebied</label>
-            <input id="subject" name="onderwerp" type="text" placeholder="Waar kunnen we u mee helpen?" />
+            <input id="subject" name="onderwerp" type="text" placeholder="Waarmee kan ik u helpen?" />
           </div>
-
-          <div class="form-row">
+          <div class="rn-veld">
             <label for="message">Bericht (optioneel)</label>
-            <textarea id="message" name="bericht" rows="6" placeholder="Vertel ons meer over uw situatie of specifieke vragen..."></textarea>
+            <textarea id="message" name="bericht" rows="6" placeholder="Vertel kort iets over uw bedrijf, het aantal medewerkers of uw vraag"></textarea>
           </div>
-
-          <div class="form-row">
-            <button type="submit" class="button large">Verstuur aanvraag <span class="arrow">→</span></button>
-          </div>
+          <button type="submit" class="rn-btn rn-btn-primary">Verstuur aanvraag<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-main">
-          <div class="footer-brand">
-            <img src="images/logo.png" alt="RI&E Noord Logo" class="footer-logo">
-            <p class="footer-tagline">Veilig werken begint met inzicht.</p>
-          </div>
-          
-          <nav class="footer-nav" aria-label="Voettekst navigatie">
-            <h4>Navigatie</h4>
-            <a href="index.html">Home</a>
-            <a href="rie.html">RI&amp;E</a>
-            <a href="over-ons.html">Over ons</a>
-          </nav>
-          
-          <div class="footer-contact">
-            <h4>Contact</h4>
-            <p>KVK: 91018358</p>
-            <p>BTW: NL004518392B49</p>
-            <p><a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a></p>
-          </div>
-        </div>
-        
-        <div class="footer-bottom">
-          <p>© <span id="year-contact"></span> RI&amp;E Noord — Alle rechten voorbehouden.</p>
-        </div>
+        <aside class="rn-card rn-contact-info" aria-label="Direct contact">
+          <h2 class="kop-3">Direct contact</h2>
+          <p><strong>E-mail:</strong> <a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a></p>
+          <p><strong>Bereikbaar:</strong> ma–vr 09:00–17:00</p>
+          <p>U hoort binnen 2 werkdagen van mij.</p>
+        </aside>
       </div>
-    </footer>
+    </section>
+  </main>
 
-    <script src="java.js"></script>
+  <footer class="rn-footer">
+    <div class="rn-footer-merk">
+      <span class="rn-footer-logo"><img src="images/logo.png" alt="RI&amp;E Noord" width="60" height="48" loading="lazy" /></span>
+      <p class="rn-footer-slogan">Veilig werken begint met inzicht.</p>
+    </div>
+    <div class="rn-footer-kolom">
+      <h2 class="label">Navigatie</h2>
+      <ul>
+        <li><a href="rie-groningen.html">RI&amp;E Groningen</a></li>
+        <li><a href="rie-friesland.html">RI&amp;E Friesland</a></li>
+        <li><a href="rie-drenthe.html">RI&amp;E Drenthe</a></li>
+        <li><a href="rie-toetsen.html">RI&amp;E laten toetsen</a></li>
+        <li><a href="over-ons.html">Over mij</a></li>
+      </ul>
+    </div>
+    <div class="rn-footer-kolom">
+      <h2 class="label">Contact</h2>
+      <ul>
+        <li><a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a></li>
+        <li>Ma–vr 09:00–17:00</li>
+        <li><a href="contact.html">Contactformulier</a></li>
+      </ul>
+    </div>
+    <div class="rn-footer-kolom">
+      <h2 class="label">Gegevens</h2>
+      <ul>
+        <li>KVK 91018358</li>
+        <li>BTW NL004518392B49</li>
+        <li>HVK, Hobeon SKO 63798</li>
+      </ul>
+    </div>
+    <p class="rn-footer-legal">© RI&amp;E Noord</p>
+  </footer>
   </body>
 </html>

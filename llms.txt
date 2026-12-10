@@ -1,20 +1,23 @@
 # RI&E Noord
 
-> RI&E Noord maakt risico-inventarisaties en -evaluaties (RI&E) met plan van aanpak voor werkgevers in de provincies Groningen, Friesland en Drenthe. Eenmanszaak uit Groningen met één vast aanspreekpunt. Een RI&E voor een klein bedrijf kost vanaf €495; grotere bedrijven krijgen vooraf een vaste prijs op maat.
+> RI&E Noord maakt risico-inventarisaties en -evaluaties (RI&E) met plan van aanpak voor werkgevers in de provincies Groningen, Friesland en Drenthe. Eenmanszaak uit Groningen met één vast aanspreekpunt, gecertificeerd hogere veiligheidskundige (kerndeskundige). Prijzen verschillen per bedrijf; na een vrijblijvend kennismakingsgesprek volgt een offerte op maat.
 
 Belangrijkste feiten:
-- Dienst: risico-inventarisatie en -evaluatie (RI&E) inclusief plan van aanpak, bedrijfsbezoek op locatie en nazorg
+- Diensten: risico-inventarisatie en -evaluatie (RI&E) opstellen, inclusief plan van aanpak, bedrijfsbezoek op locatie en nazorg; en RI&E toetsen als gecertificeerd hogere veiligheidskundige
 - Werkgebied: provincie Groningen (o.a. Groningen-stad, Hoogezand, Veendam, Winschoten, Delfzijl, Eemshaven, Stadskanaal, Leek), Friesland (o.a. Leeuwarden, Drachten, Sneek, Heerenveen) en Drenthe (o.a. Assen, Emmen, Hoogeveen, Meppel)
-- Prijs: vanaf €495 voor kleine bedrijven
-- Doorlooptijd: meestal binnen een werkdag contact; RI&E voor een klein bedrijf in 2 tot 4 weken klaar
+- Prijs: verschilt per bedrijf (o.a. aantal medewerkers, locaties, branche en risico's); offerte op maat na kennismaking
+- Doorlooptijd: binnen 2 werkdagen contact; RI&E voor een klein bedrijf in 2 tot 4 weken klaar
 - Contact: rienoord@gmail.com, of via https://rienoord.nl/contact.html
+- Certificering: gecertificeerd Hogere Veiligheidskundige (HVK), Hobeon SKO-registratie 63798; daarmee kerndeskundige die RI&E's mag toetsen
+- Achtergrond: sinds 2011 werkzaam in kwaliteit, veiligheid, gezondheid en milieu in de industrie; opleidingen HVK, MVK, lead auditor ISO 45001/ISO 14001/OHSAS 18001, Chemische Technologie (Hanzehogeschool Groningen)
 - KVK: 91018358
 
 ## Pagina's
 
 - [Home: wat is een RI&E](https://rienoord.nl/): uitleg over de risico-inventarisatie en -evaluatie, wettelijke plicht, werkwijze en veelgestelde vragen
-- [RI&E Groningen](https://rienoord.nl/rie.html): RI&E laten maken in stad en provincie Groningen, werkgebied, prijzen en FAQ
+- [RI&E Groningen](https://rienoord.nl/rie-groningen.html): RI&E laten maken in stad en provincie Groningen, werkgebied, branches en FAQ
 - [RI&E Friesland](https://rienoord.nl/rie-friesland.html): RI&E voor bedrijven in Friesland
 - [RI&E Drenthe](https://rienoord.nl/rie-drenthe.html): RI&E voor bedrijven in Drenthe
-- [Over RI&E Noord](https://rienoord.nl/over-ons.html): aanpak en werkwijze
+- [RI&E laten toetsen](https://rienoord.nl/rie-toetsen.html): wanneer toetsing verplicht is, hoe het werkt, wat u aanlevert en terugkrijgt
+- [Over RI&E Noord](https://rienoord.nl/over-ons.html): certificering, achtergrond, opleidingen en werkwijze
 - [Contact en offerte](https://rienoord.nl/contact.html): offerte aanvragen

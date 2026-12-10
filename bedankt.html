@@ -1,84 +1,92 @@
 <!DOCTYPE html>
 <html lang="nl">
   <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MJXT36CKGH"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-MJXT36CKGH');
+    </script>
+
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bedankt voor uw bericht — RI&E Noord</title>
-    <meta name="description" content="Bedankt voor uw interesse in RI&E Noord. We nemen binnen 24 uur contact met u op." />
-    <link rel="stylesheet" href="styles.css" />
-    <meta http-equiv="refresh" content="5;url=index.html" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <link rel="apple-touch-icon" href="images/logo.png" />
+    <title>Bedankt voor uw aanvraag — RI&E Noord</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=1" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="index.html" class="brand"><img src="images/logo.png" alt="RI&E Noord" class="logo-img"/></a>
-        <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toon navigatie"><span class="hamburger"></span></button>
-        <nav id="primary-nav" class="primary-nav">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="rie.html">RI&amp;E</a></li>
-            <li><a href="over-ons.html">Over ons</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+  <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
+  <header class="rn-header">
+    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo.png" alt="RI&amp;E Noord" width="50" height="40" /></a>
+    <nav class="rn-nav" aria-label="Hoofdmenu">
+      <a href="index.html">Home</a>
+      <a href="rie-groningen.html">RI&amp;E</a>
+      <a href="over-ons.html">Over mij</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking</a></div>
+  </header>
 
-    <main class="container">
-      <article class="page thank-you-page">
-        <div class="thank-you-content">
-          <div class="success-icon">✓</div>
-          <h1>Bedankt voor uw aanvraag!</h1>
-          
-          <p class="lead-text">We hebben uw bericht succesvol ontvangen en u ontvangt binnen enkele minuten een bevestigingsmail op het opgegeven e-mailadres.</p>
-          
-          <div class="thank-you-box">
-            <h2>Wat gebeurt er nu?</h2>
-            <ol class="process-list">
-              <li><strong>Bevestiging</strong> — U ontvangt een automatische bevestiging per e-mail</li>
-              <li><strong>Beoordeling</strong> — Ons team bekijkt uw aanvraag zorgvuldig</li>
-              <li><strong>Contact</strong> — We nemen binnen 24 uur telefonisch of per e-mail contact met u op</li>
-              <li><strong>Advies</strong> — We bespreken uw situatie en maken een offerte op maat</li>
-            </ol>
-          </div>
+  <main id="inhoud">
+    <section class="rn-paginakop">
+      <span class="rn-check-dot rn-bevestiging"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <h1>Bedankt voor uw aanvraag</h1>
+      <p class="intro">Uw bericht is goed aangekomen. Ik neem binnen 2 werkdagen contact met u op.</p>
+      <div class="rn-knoppen"><a class="rn-btn rn-btn-secondary" href="index.html">Terug naar home</a><a class="rn-btn rn-btn-outline" href="rie-groningen.html">Meer over de RI&amp;E</a></div>
+    </section>
 
-          <p><strong>Geschatte reactietijd:</strong> Binnen 24 uur op werkdagen</p>
-          
-          <div class="cta-center">
-            <a class="button large" href="index.html">Terug naar home</a>
-            <a class="button-secondary" href="rie.html">Meer over RI&amp;E</a>
-          </div>
+    <section class="rn-sectie rn-sectie-zacht">
+      <h2 class="kop-1">Wat gebeurt er nu?</h2>
+      <ol class="rn-steps">
+        <li><h3 class="kop-3">Beoordeling</h3><p>Ik bekijk uw aanvraag en uw situatie.</p></li>
+        <li><h3 class="kop-3">Contact</h3><p>Binnen 2 werkdagen neem ik telefonisch of per e-mail contact met u op.</p></li>
+        <li><h3 class="kop-3">Kennismaking</h3><p>We bespreken uw bedrijf en wat u nodig heeft.</p></li>
+        <li><h3 class="kop-3">Offerte</h3><p>U ontvangt een vrijblijvende offerte op maat.</p></li>
+      </ol>
+    </section>
+  </main>
 
-          <p class="redirect-notice">U wordt automatisch doorgestuurd naar de homepage over 5 seconden...</p>
-        </div>
-      </article>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-main">
-          <div class="footer-brand">
-            <h3>RI&amp;E Noord</h3>
-            <p>KVK: 91018358<br />
-               BTW-id: NL004518392B49<br />
-               <a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a></p>
-          </div>
-          
-          <nav class="footer-nav" aria-label="Voettekst navigatie">
-            <h4>Navigatie</h4>
-            <a href="index.html">Home</a>
-            <a href="rie.html">RI&amp;E</a>
-            <a href="over-ons.html">Over ons</a>
-            <a href="contact.html">Contact</a>
-          </nav>
-        </div>
-        
-        <div class="footer-bottom">
-          <p>© <span id="year-thank-you"></span> RI&amp;E Noord — Alle rechten voorbehouden</p>
-        </div>
-      </div>
-    </footer>
-
-    <script src="java.js"></script>
+  <footer class="rn-footer">
+    <div class="rn-footer-merk">
+      <span class="rn-footer-logo"><img src="images/logo.png" alt="RI&amp;E Noord" width="60" height="48" loading="lazy" /></span>
+      <p class="rn-footer-slogan">Veilig werken begint met inzicht.</p>
+    </div>
+    <div class="rn-footer-kolom">
+      <h2 class="label">Navigatie</h2>
+      <ul>
+        <li><a href="rie-groningen.html">RI&amp;E Groningen</a></li>
+        <li><a href="rie-friesland.html">RI&amp;E Friesland</a></li>
+        <li><a href="rie-drenthe.html">RI&amp;E Drenthe</a></li>
+        <li><a href="rie-toetsen.html">RI&amp;E laten toetsen</a></li>
+        <li><a href="over-ons.html">Over mij</a></li>
+      </ul>
+    </div>
+    <div class="rn-footer-kolom">
+      <h2 class="label">Contact</h2>
+      <ul>
+        <li><a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a></li>
+        <li>Ma–vr 09:00–17:00</li>
+        <li><a href="contact.html">Contactformulier</a></li>
+      </ul>
+    </div>
+    <div class="rn-footer-kolom">
+      <h2 class="label">Gegevens</h2>
+      <ul>
+        <li>KVK 91018358</li>
+        <li>BTW NL004518392B49</li>
+        <li>HVK, Hobeon SKO 63798</li>
+      </ul>
+    </div>
+    <p class="rn-footer-legal">© RI&amp;E Noord</p>
+  </footer>
   </body>
 </html>

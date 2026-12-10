@@ -10,7 +10,7 @@ Kenmerken:
 
 Bestanden:
 - `index.html` — Home
-- `rie.html` — Uitleg over RI&E
+- `rie-groningen.html` — Uitleg over RI&E
 - `over-ons.html` — Team en missie
 - `contact.html` — Contactformulier met client-side validatie
 - `styles.css` — centrale styling
