@@ -13,8 +13,9 @@
     
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="images/logo.png" />
-    <link rel="apple-touch-icon" href="images/logo.png" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png" />
+    <link rel="apple-touch-icon" href="images/favicon-180.png" />
     
     <!-- SEO Meta Tags -->
     <title>RI&E Groningen | Risico-inventarisatie en -evaluatie in Groningen | RI&E Noord</title>
@@ -28,7 +29,7 @@
     <!-- Open Graph / Social Media -->
     <meta property="og:title" content="RI&E Groningen | Risico-inventarisatie en -evaluatie | RI&E Noord" />
     <meta property="og:description" content="Risico-inventarisatie en -evaluatie voor bedrijven in stad en provincie Groningen. Lokale adviseur, persoonlijk contact." />
-    <meta property="og:image" content="https://rienoord.nl/images/logo.png" />
+    <meta property="og:image" content="https://rienoord.nl/images/deelafbeelding.png" />
     <meta property="og:url" content="https://rienoord.nl/rie-groningen.html" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="nl_NL" />
@@ -37,7 +38,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="RI&E Groningen | Risico-inventarisatie en -evaluatie" />
     <meta name="twitter:description" content="Risico-inventarisatie en -evaluatie voor bedrijven in Groningen" />
-    <meta name="twitter:image" content="https://rienoord.nl/images/logo.png" />
+    <meta name="twitter:image" content="https://rienoord.nl/images/deelafbeelding.png" />
     
     <!-- Structured Data: LocalBusiness -->
     <script type="application/ld+json">
@@ -78,6 +79,30 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Is een RI&E verplicht voor mijn bedrijf in Groningen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, vanaf de eerste medewerker. Dat staat in artikel 5 van de Arbowet. Het geldt voor een kapsalon in de binnenstad net zo goed als voor een installatiebedrijf op Zernike, een bouwbedrijf in Hoogezand of een logistiek bedrijf in de Eemshaven."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie komt er bij mij langs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ik, vanuit Groningen-stad. RI&E Noord is gevestigd in Groningen. U heeft één vast aanspreekpunt: geen callcenter en geen dik rapport vol jargon, maar een praktische RI&E waar u mee verder kunt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat kost een RI&E in Groningen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dat hangt af van uw bedrijf. Na een vrijblijvend kennismakingsgesprek krijgt u een offerte op maat. Zo weet u vooraf waar u aan toe bent."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Wat is een risico-inventarisatie en -evaluatie?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -86,26 +111,18 @@
         },
         {
           "@type": "Question",
-          "name": "Is een RI&E verplicht voor mijn bedrijf in Groningen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ja. Elke werkgever met personeel is volgens artikel 5 van de Arbowet verplicht een actuele RI&E met plan van aanpak te hebben. Dit geldt vanaf de eerste medewerker, ook voor oproepkrachten en stagiairs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wat kost een RI&E in Groningen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dat verschilt per bedrijf. De kosten hangen af van onder andere het aantal medewerkers, het aantal locaties, de branche en de risico's op de werkvloer. Na een vrijblijvend kennismakingsgesprek krijgt u een offerte op maat."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Hoe lang duurt het maken van een RI&E?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Na uw aanvraag hoort u binnen 2 werkdagen van mij. Een bedrijfsbezoek kan vaak binnen een week. Voor een gemiddeld klein bedrijf is de RI&E met plan van aanpak binnen 2 tot 4 weken klaar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Voor welke bedrijven werkt u?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Voor het mkb in allerlei branches: bouw en installatie, productie en techniek, transport en logistiek, horeca, detailhandel, zorg en welzijn, kantoren en dienstverlening, en agrarische bedrijven."
           }
         },
         {
@@ -131,95 +148,143 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="css/huisstijl.css?v=1" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=35" />
+    <script src="js/site.js?v=35" defer></script>
   </head>
   <body>
   <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
   <header class="rn-header">
-    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo.png" alt="RI&amp;E Noord" width="50" height="40" /></a>
-    <nav class="rn-nav" aria-label="Hoofdmenu">
+    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo-noord-wit.svg" alt="RI&amp;E Noord" width="139" height="40" /></a>
+    <nav class="rn-nav" id="rn-hoofdmenu" aria-label="Hoofdmenu">
       <a href="index.html">Home</a>
-      <a href="rie-groningen.html" aria-current="page">RI&amp;E</a>
-      <a href="over-ons.html">Over mij</a>
+      <div class="rn-nav-groep">
+        <button type="button" class="rn-nav-knop rn-nav-actief" aria-expanded="false" aria-controls="rn-nav-rie">RI&amp;E<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="rn-nav-menu" id="rn-nav-rie">
+          <p class="rn-nav-menu-kop">RI&amp;E per provincie</p>
+          <a href="rie-groningen.html" aria-current="page"><span>RI&amp;E Groningen</span></a>
+          <a href="rie-friesland.html"><span>RI&amp;E Friesland</span></a>
+          <a href="rie-drenthe.html"><span>RI&amp;E Drenthe</span></a>
+        </div>
+      </div>
+      <a href="rie-toetsen.html">Toetsen</a>
+      <a href="over-ons.html">Over ons</a>
       <a href="contact.html">Contact</a>
+      <a class="rn-btn rn-btn-primary rn-nav-cta" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </nav>
-    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking</a></div>
+    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <button type="button" class="rn-menu-knop" aria-expanded="false" aria-controls="rn-hoofdmenu" aria-label="Menu openen"><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span></button>
   </header>
 
   <main id="inhoud">
-    <section class="rn-hero">
-      <div class="rn-hero-text">
-        <h1 class="kop-xl rn-hero-title">RI&amp;E <em>Groningen</em></h1>
-        <div class="rn-hero-side">
-          <p class="intro">Risico-inventarisatie en -evaluatie voor uw bedrijf in de stad of provincie Groningen. Duidelijk advies, persoonlijk contact en snelle service. Ik kom langs, kijk naar uw situatie en zorg dat u aan de Arbowet voldoet.</p>
-          <div class="rn-hero-actions"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="rn-btn rn-btn-outline" href="#werkwijze">Hoe werkt het?</a></div>
-        </div>
+    <section class="rn-pk" aria-labelledby="kop-h">
+      <div class="rn-pk-tekst">
+        <h1 class="rn-ha-titel rn-pk-titel" id="kop-h">RI&amp;E <em>Groningen</em></h1>
+        <p class="rn-pk-intro">Risico-inventarisatie en -evaluatie voor uw bedrijf in de stad of provincie Groningen. Ik kom langs, kijk naar uw situatie en zorg dat u aan de Arbowet voldoet.</p>
+        <div class="rn-knoppen"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
-      <div class="rn-hero-media">
-        <img src="images/achtergrond-hero.jpg" alt="Oranje gehoorbescherming aan een haak op de werkvloer" width="4288" height="2848" fetchpriority="high" />
-        <div class="rn-hero-notch"><span class="rn-tag rn-tag-blauw">Groningen</span><a class="rn-tag rn-tag-blauw" href="rie-friesland.html">Friesland</a><a class="rn-tag rn-tag-blauw" href="rie-drenthe.html">Drenthe</a></div>
-      </div>
+      <div class="rn-pk-beeld"><img src="images/foto/overleg-bouwplaats.jpg" alt="Drie medewerkers met helmen en hesjes bekijken van bovenaf gezien een bouwtekening en laptop" width="1800" height="1200" fetchpriority="high" /></div>
     </section>
 
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">RI&amp;E laten maken in Groningen</h2>
-      <div class="rn-tekst">
-        <p>Heeft u een bedrijf in Groningen met personeel? Dan bent u volgens de Arbowet verplicht om een <strong>risico-inventarisatie en -evaluatie (RI&amp;E)</strong> te hebben, met een plan van aanpak. Dat geldt voor een kapsalon in de binnenstad net zo goed als voor een installatiebedrijf op Zernike, een bouwbedrijf in Hoogezand of een logistiek bedrijf in de Eemshaven.</p>
-        <p>RI&amp;E Noord is gevestigd in Groningen. Ik ken de regio en kom bij u langs op locatie. U heeft één vast aanspreekpunt, geen callcenter en geen dikke rapporten vol jargon, maar een praktische RI&amp;E waar u echt mee verder kunt.</p>
-        <h3 class="kop-3">Werkgebied in de provincie Groningen</h3>
-        <p>Ik maak RI&amp;E's voor bedrijven in de hele provincie, onder andere in:</p>
-        <ul>
-          <li>Groningen-stad (binnenstad, Zernike, Hoogkerk, Ten Boer en de bedrijventerreinen)</li>
-          <li>Midden-Groningen: Hoogezand, Sappemeer en Slochteren</li>
-          <li>Eemsdelta: Delfzijl, Appingedam, Loppersum en de Eemshaven</li>
-          <li>Oost-Groningen: Veendam, Winschoten, Stadskanaal, Pekela en Oldambt</li>
-          <li>Westerkwartier en Het Hogeland: Leek, Zuidhorn, Grootegast, Winsum, Uithuizen en Bedum</li>
+    <section class="rn-sectie rn-kop-gebied">
+      <h2 class="kop-1">Ik kom langs in de hele provincie</h2>
+        <ul class="rn-gebied">
+          <li class="rn-gebied-breed rn-gebied-thuis"><span class="rn-gebied-regio">Groningen-stad</span><span class="rn-gebied-plaatsen">Binnenstad, Zernike, Hoogkerk, Ten Boer en de bedrijventerreinen</span></li>
+          <li class=""><span class="rn-gebied-regio">Midden-Groningen</span><span class="rn-gebied-plaatsen">Hoogezand, Sappemeer, Slochteren</span></li>
+          <li class=""><span class="rn-gebied-regio">Eemsdelta</span><span class="rn-gebied-plaatsen">Delfzijl, Appingedam, Loppersum, Eemshaven</span></li>
+          <li class=""><span class="rn-gebied-regio">Oost-Groningen</span><span class="rn-gebied-plaatsen">Veendam, Winschoten, Stadskanaal, Pekela, Oldambt</span></li>
+          <li class=""><span class="rn-gebied-regio">Westerkwartier en Het Hogeland</span><span class="rn-gebied-plaatsen">Leek, Zuidhorn, Grootegast, Winsum, Uithuizen, Bedum</span></li>
         </ul>
-        <p>Zit uw bedrijf net over de grens? Bekijk dan ook <a href="rie-drenthe.html">RI&amp;E Drenthe</a> (Assen, Emmen, Roden) of <a href="rie-friesland.html">RI&amp;E Friesland</a> (Leeuwarden, Drachten, Heerenveen).</p>
-        <h3 class="kop-3">Voor welke bedrijven?</h3>
-        <p>Ik werk voor het mkb in allerlei branches: bouw en installatie, productie en techniek, transport en logistiek, horeca, detailhandel, zorg en welzijn, kantoren en dienstverlening, en agrarische bedrijven. Waar een erkende branche-RI&amp;E of arbocatalogus bestaat, gebruik ik die als basis.</p>
-        <h3 class="kop-3">Wat kost een RI&amp;E in Groningen?</h3>
-        <p>Dat verschilt per bedrijf. De kosten hangen af van onder andere het aantal medewerkers, het aantal locaties, de branche en de risico's op de werkvloer. Na een vrijblijvend kennismakingsgesprek krijgt u een offerte op maat.</p>
-      </div>
+      <p class="rn-kop-gebied-voet">Net over de grens? Bekijk <a href="rie-drenthe.html">RI&amp;E Drenthe</a> of <a href="rie-friesland.html">RI&amp;E Friesland</a>.</p>
     </section>
 
     <section class="rn-sectie" id="werkwijze">
-      <h2 class="kop-1">Hoe werkt een RI&amp;E?</h2>
-      <ol class="rn-steps">
-        <li><h3 class="kop-3">Inventariseren</h3><p>Breng alle risico's in kaart.</p></li>
-        <li><h3 class="kop-3">Evalueren</h3><p>Beoordeel de ernst van elk risico.</p></li>
-        <li><h3 class="kop-3">Plan van aanpak</h3><p>Maak concrete maatregelen.</p></li>
-        <li><h3 class="kop-3">Opvolging</h3><p>Zorg voor een veilige werkplek.</p></li>
+      <h2 class="kop-1">Zo krijgt u uw RI&amp;E</h2>
+      <p class="rn-sectie-intro">Van het eerste gesprek tot een veilige werkplek, met één aanspreekpunt.</p>
+      <ol class="rn-steps" data-onthul>
+        <li><h3 class="kop-3">Kennismaking</h3><p>We bespreken uw bedrijf en wat u nodig heeft.</p><span class="rn-tag rn-tag-blauw rn-stap-wanneer">Reactie binnen 2 werkdagen</span></li>
+        <li><h3 class="kop-3">Bedrijfsbezoek</h3><p>Ik kom langs en kijk mee op de werkvloer.</p><span class="rn-tag rn-tag-blauw rn-stap-wanneer">Vaak binnen een week</span></li>
+        <li><h3 class="kop-3">RI&amp;E en plan van aanpak</h3><p>Ik breng de risico's in kaart, beoordeel ze en zet de maatregelen op een rij: wat, wie en wanneer.</p><span class="rn-tag rn-tag-blauw rn-stap-wanneer">Meestal na 2 tot 4 weken</span></li>
+        <li><h3 class="kop-3">Opvolging</h3><p>Ik help bij de maatregelen en houd uw RI&amp;E actueel.</p><span class="rn-tag rn-tag-blauw rn-stap-wanneer">Zolang u dat wilt</span></li>
       </ol>
     </section>
 
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Opstellen of laten toetsen</h2>
-      <p class="rn-sectie-intro">Heeft u nog geen RI&amp;E, dan stel ik hem voor u op. Heeft u er al een, dan kan ik hem toetsen. Als gecertificeerd hogere veiligheidskundige mag ik allebei.</p>
-      <div class="rn-grid3">
-        <a class="rn-card rn-card-uitgelicht rn-card-klikbaar" href="contact.html"><span class="rn-card-label">Nog geen RI&amp;E</span><h3 class="rn-card-title">RI&amp;E laten opstellen</h3><p>Bedrijfsbezoek, RI&amp;E-rapport en plan van aanpak, met nazorg. Voor bedrijven in de hele provincie Groningen.</p><span class="rn-card-link">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-        <a class="rn-card rn-card-klikbaar" href="rie-toetsen.html"><span class="rn-card-label">Meer dan 25 medewerkers</span><h3 class="rn-card-title">RI&amp;E laten toetsen</h3><p>Verplicht bij meer dan 25 medewerkers, of als u geen erkend branche-instrument gebruikt.</p><span class="rn-card-link">Zo werkt toetsen<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  <div class="rn-ladder">
+    <section class="rn-trede">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Is een RI&amp;E verplicht voor mijn bedrijf in Groningen?</h2>
+        <p class="rn-antwoord">Ja, vanaf de eerste medewerker.</p>
+        <p>Dat staat in artikel 5 van de Arbowet. Het geldt voor een kapsalon in de binnenstad net zo goed als voor een installatiebedrijf op Zernike, een bouwbedrijf in Hoogezand of een logistiek bedrijf in de Eemshaven.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <div class="rn-paneel rn-paneel-blauw">
+          <p class="rn-paneel-kop">De RI&amp;E geldt ook voor:</p>
+          <ul class="rn-checklist">
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>oproepkrachten</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>stagiairs</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>uitzendkrachten</span></li>
+        </ul>
+        </div>
       </div>
     </section>
+    <section class="rn-trede rn-trede-om">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Wie komt er bij mij langs?</h2>
+        <p class="rn-antwoord">Ik, vanuit Groningen-stad.</p>
+        <p>RI&amp;E Noord is gevestigd in Groningen. U heeft één vast aanspreekpunt: geen callcenter en geen dik rapport vol jargon, maar een praktische RI&amp;E waar u mee verder kunt.</p>
+        <a class="rn-trede-link" href="over-ons.html">Meer over RI&amp;E Noord<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="rn-trede-schema">
+        <figure class="rn-foto"><img src="images/foto/brandblussers-controle.jpg" alt="Rij brandblussers die worden gecontroleerd, met een klembord en pen op de voorgrond" width="1600" height="808" loading="lazy" decoding="async" sizes="(max-width: 860px) 100vw, 560px" /></figure>
+      </div>
+    </section>
+    <section class="rn-trede">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Wat kost een RI&amp;E in Groningen?</h2>
+        <p class="rn-antwoord">Dat hangt af van uw bedrijf.</p>
+        <p>Na een vrijblijvend kennismakingsgesprek krijgt u een offerte op maat. Zo weet u vooraf waar u aan toe bent.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <div class="rn-paneel">
+          <p class="rn-paneel-kop">De prijs hangt af van:</p>
+          <ul class="rn-factoren">
+            <li>Aantal medewerkers</li>
+            <li>Aantal locaties</li>
+            <li>Uw branche</li>
+            <li>Risico's op de werkvloer</li>
+          </ul>
+          <p class="rn-factoren-uitkomst"><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span>Offerte op maat, vooraf</p>
+        </div>
+      </div>
+    </section>
+    <section class="rn-trede rn-trede-om">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Opstellen of laten toetsen?</h2>
+        <p class="rn-antwoord">Dat hangt af van wat u al heeft.</p>
+        <p>Heeft u nog geen RI&amp;E, dan stel ik hem voor u op. Heeft u er al een, dan kan ik hem toetsen. Als gecertificeerd hogere veiligheidskundige mag ik allebei.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <div class="rn-wegen">
+        <a class="rn-card rn-card-uitgelicht rn-card-klikbaar" href="contact.html"><span class="rn-card-label">Nog geen RI&amp;E</span><h3 class="rn-card-title">RI&amp;E laten opstellen</h3><p>Bedrijfsbezoek, RI&amp;E-rapport en plan van aanpak, met nazorg. Voor bedrijven in de hele provincie Groningen.</p><span class="rn-card-link">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="rn-card rn-card-klikbaar" href="rie-toetsen.html"><span class="rn-card-label">Al een RI&amp;E</span><h3 class="rn-card-title">RI&amp;E laten toetsen</h3><p>Verplicht bij meer dan 25 medewerkers, of als u geen erkend branche-instrument gebruikt.</p><span class="rn-card-link">Zo werkt toetsen<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+  </div>
 
-    <section class="rn-sectie">
-      <h2 class="kop-1">Veelgestelde vragen over RI&amp;E in Groningen</h2>
+    <section class="rn-sectie rn-sectie-zacht">
+      <h2 class="kop-1">Nog meer vragen over RI&amp;E in Groningen</h2>
       <div class="rn-vragen">
         <details class="rn-vraag" open>
           <summary><span>Wat is een risico-inventarisatie en -evaluatie?</span><span class="rn-vraag-icoon"><svg viewBox="0 0 24 24" class="rn-plus" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
           <div class="rn-vraag-antwoord"><p>Een risico-inventarisatie en -evaluatie (RI&amp;E) is een overzicht van alle risico's voor de veiligheid en gezondheid van medewerkers, met een plan van aanpak waarin staat welke maatregelen u neemt, wie verantwoordelijk is en wanneer het klaar is.</p></div>
         </details>
         <details class="rn-vraag">
-          <summary><span>Is een RI&amp;E verplicht voor mijn bedrijf in Groningen?</span><span class="rn-vraag-icoon"><svg viewBox="0 0 24 24" class="rn-plus" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
-          <div class="rn-vraag-antwoord"><p>Ja. Elke werkgever met personeel is volgens artikel 5 van de Arbowet verplicht een actuele RI&amp;E met plan van aanpak te hebben. Dit geldt vanaf de eerste medewerker, ook voor oproepkrachten en stagiairs.</p></div>
-        </details>
-        <details class="rn-vraag">
-          <summary><span>Wat kost een RI&amp;E in Groningen?</span><span class="rn-vraag-icoon"><svg viewBox="0 0 24 24" class="rn-plus" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
-          <div class="rn-vraag-antwoord"><p>Dat verschilt per bedrijf. De kosten hangen af van onder andere het aantal medewerkers, het aantal locaties, de branche en de risico's op de werkvloer. Na een vrijblijvend kennismakingsgesprek krijgt u een offerte op maat.</p></div>
-        </details>
-        <details class="rn-vraag">
           <summary><span>Hoe lang duurt het maken van een RI&amp;E?</span><span class="rn-vraag-icoon"><svg viewBox="0 0 24 24" class="rn-plus" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
           <div class="rn-vraag-antwoord"><p>Na uw aanvraag hoort u binnen 2 werkdagen van mij. Een bedrijfsbezoek kan vaak binnen een week. Voor een gemiddeld klein bedrijf is de RI&amp;E met plan van aanpak binnen 2 tot 4 weken klaar.</p></div>
+        </details>
+        <details class="rn-vraag">
+          <summary><span>Voor welke bedrijven werkt u?</span><span class="rn-vraag-icoon"><svg viewBox="0 0 24 24" class="rn-plus" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+          <div class="rn-vraag-antwoord"><p>Voor het mkb in allerlei branches: bouw en installatie, productie en techniek, transport en logistiek, horeca, detailhandel, zorg en welzijn, kantoren en dienstverlening, en agrarische bedrijven.</p></div>
         </details>
         <details class="rn-vraag">
           <summary><span>Moet de RI&amp;E getoetst worden?</span><span class="rn-vraag-icoon"><svg viewBox="0 0 24 24" class="rn-plus" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
@@ -232,16 +297,7 @@
       </div>
     </section>
 
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Ook in andere regio's</h2>
-      <p class="rn-sectie-intro">Ik werk ook in Friesland en Drenthe.</p>
-      <div class="rn-grid3">
-        <a class="rn-card rn-card-klikbaar" href="rie-friesland.html"><h3 class="rn-card-title">RI&amp;E Friesland</h3><p>Voor bedrijven in Friesland.</p><span class="rn-card-link">Lees meer<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-        <a class="rn-card rn-card-klikbaar" href="rie-drenthe.html"><h3 class="rn-card-title">RI&amp;E Drenthe</h3><p>Voor bedrijven in Drenthe.</p><span class="rn-card-link">Lees meer<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-      </div>
-    </section>
-
-    <section class="rn-cta">
+    <section class="rn-cta" data-onthul>
       <h2 class="kop-1">Zullen we kennismaken?</h2>
       <div class="rn-cta-side">
         <p>Een vrijblijvend gesprek over uw bedrijf. U hoort binnen 2 werkdagen van mij.</p>
@@ -253,7 +309,7 @@
 
   <footer class="rn-footer">
     <div class="rn-footer-merk">
-      <span class="rn-footer-logo"><img src="images/logo.png" alt="RI&amp;E Noord" width="60" height="48" loading="lazy" /></span>
+      <span class="rn-footer-logo"><img src="images/logo-noord-blauw.svg" alt="RI&amp;E Noord" width="152" height="44" loading="lazy" /></span>
       <p class="rn-footer-slogan">Veilig werken begint met inzicht.</p>
     </div>
     <div class="rn-footer-kolom">
@@ -263,7 +319,7 @@
         <li><a href="rie-friesland.html">RI&amp;E Friesland</a></li>
         <li><a href="rie-drenthe.html">RI&amp;E Drenthe</a></li>
         <li><a href="rie-toetsen.html">RI&amp;E laten toetsen</a></li>
-        <li><a href="over-ons.html">Over mij</a></li>
+        <li><a href="over-ons.html">Over ons</a></li>
       </ul>
     </div>
     <div class="rn-footer-kolom">

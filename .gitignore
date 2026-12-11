@@ -27,3 +27,12 @@ desktop.ini
 # Build outputs (if using build tools later)
 dist/
 build/
+
+# Werkmateriaal ontwerpskills (niet deployen)
+.taste-skill-zoek/
+.taste-skill/
+.impeccable/
+shots/
+
+# Interne notities (niet publiceren)
+PRODUCT.md

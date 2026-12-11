@@ -1,0 +1,123 @@
+/* Homepage: pagina-opmaak uit het ontwerp (index.html), alleen op de homepage geladen */
+  /* Pagina-opmaak bovenop de huisstijl: één container (.wrap) voor header, secties en footer */
+  :root { --breedte: 1240px; }
+  .wrap { width: min(100% - 2 * var(--zijkant, 24px), var(--breedte)); margin-inline: auto; }
+  @media (max-width: 700px) { .wrap { --zijkant: 20px; } }
+  .rn-ha, .rn-sectie, .rn-footer-buiten { padding-left: 0; padding-right: 0; }
+  .rn-sectie-cta { padding: var(--space-12) 0; }
+  .rn-sectie-cta .rn-cta { margin: 0; align-items: start; }
+  .rn-footer-buiten { background: var(--surface-soft); }
+  .rn-footer { padding-left: 0; padding-right: 0; }
+  .rn-footer-kolom h3 { margin: 0 0 var(--space-3); color: var(--ink-muted); text-transform: uppercase; letter-spacing: .06em; }
+  .skip-link { position: absolute; left: 0; top: -80px; z-index: 10; background: var(--surface); color: var(--ink); padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); font-weight: 700; }
+  .skip-link:focus { top: 8px; outline: 3px solid var(--signaal-oranje); outline-offset: 2px; }
+  .rn-header .rn-btn-primary:focus-visible, .rn-header a:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+  .sectie-kop { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); align-items: start; margin-bottom: var(--space-12); }
+  .sectie-kop h2 { margin: 0; font-size: clamp(30px, 4.4vw, 48px); text-wrap: balance; }
+  .sectie-kop p { margin: 0; color: var(--ink-muted); font-size: 19px; max-width: 46ch; }
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); align-items: start; }
+  .split h2 { margin: 0 0 var(--space-4); font-size: clamp(30px, 4.4vw, 48px); text-wrap: balance; }
+  .split .lead { margin: 0 0 var(--space-8); color: var(--ink-muted); font-size: 19px; max-width: 48ch; }
+  .foto { position: relative; border-radius: var(--radius-xl); overflow: hidden; background: var(--noord-blauw-licht); }
+  .foto img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 600ms cubic-bezier(.16,1,.3,1); }
+  .foto:hover img { transform: scale(1.025); }
+  .foto--breed { aspect-ratio: 16 / 7; margin-top: var(--space-12); }
+  .foto--staand { aspect-ratio: 4 / 3; }
+  .rn-grid3 { margin-top: var(--space-12); }
+  .rn-sectie .wrap > h2 { margin: 0 0 var(--space-12); font-size: clamp(30px, 4.4vw, 48px); }
+  .mkb-lijst { font-size: 17px; }
+  .mkb-lijst strong { color: var(--ink); }
+  .rn-vragen-wrap { align-items: stretch; }
+  .vragen-kolom { position: relative; }
+  .vragen-kolom .rn-vragen-beeld { position: sticky; top: var(--space-6); }
+  .rn-vraag summary > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+  .rn-footer-credits { color: var(--ink-muted); }
+  .ha-split { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: var(--space-12); align-items: center; text-align: left; justify-items: start; }
+  .ha-split .rn-ha-titel { max-width: none; font-size: clamp(40px, 5.3vw, 74px); line-height: .98; }
+  .ha-split .rn-ha-intro { margin: 0; max-width: 46ch; color: #3e4a5d; }
+  .rn-ha { padding-top: var(--space-12); }
+  .rn-ha-media { margin-top: var(--space-8); }
+  .rn-ha-keuze .rn-btn-primary { min-height: 50px; padding: 0 var(--space-6); }
+  @media (max-width: 900px) { .ha-split { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); } }
+  .kaart { display: flex; flex-direction: column; }
+  .kaart p { flex: 1; }
+  .kaart-knop { align-self: flex-start; margin-top: var(--space-4); }
+  .rn-card-uitgelicht .kaart-knop:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+  .rn-btn { max-width: 100%; }
+  .split .rn-btn-outline { white-space: normal; text-align: left; }
+  .vragen-kolom .rn-vragen-beeld { aspect-ratio: 4 / 3; }
+  .kaart p:not(.rn-card-uitgelicht p) { color: #3e4a5d; }
+  .rn-card-uitgelicht p { color: var(--on-blauw); }
+  .vragen-knop { margin-top: var(--space-6); }
+  .rn-ha-intro, .split .lead, .sectie-kop p, .rn-vraag-antwoord p { color: #3e4a5d; }
+  .rn-segment input:focus-visible + label { outline: 3px solid var(--signaal-oranje); outline-offset: 2px; }
+  .rn-cta a:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+  @media (max-width: 860px) {
+    .sectie-kop, .split { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+    .split .foto { order: -1; }
+    .foto--staand { aspect-ratio: 16 / 10; }
+    .foto--breed { aspect-ratio: 4 / 3; margin-top: var(--space-8); }
+    .vragen-kolom { order: -1; }
+    .vragen-kolom .rn-vragen-beeld { position: relative; top: 0; }
+  }
+  @media (max-width: 400px) { .rn-cta h2 { font-size: 30px; overflow-wrap: anywhere; } }
+  @media (max-width: 400px) { .rn-vraag summary { font-size: 17px; } .rn-vraag-icoon { width: 32px; height: 32px; } }
+  @media (prefers-reduced-motion: reduce) { .foto img { transition: none; } }
+
+/* Aanvullingen voor rienoord.nl */
+/* De subpagina's zetten de kaartenrij strak tegen de kop; hier hoort er ruimte tussen */
+.rn-sectie .rn-grid3 { margin-top: var(--space-12); }
+/* Lege fotoplek tot de eigen foto er is */
+.foto-leeg { background: var(--noord-blauw-licht); }
+.vragen-meer[hidden] { display: none; }
+/* Korte uitlegsectie over de RI&E (SEO-tekst) */
+.uitleg-tekst p { margin: 0 0 var(--space-4); color: #3e4a5d; max-width: 62ch; }
+.uitleg-tekst p:last-child { margin-bottom: 0; }
+.uitleg-tekst a { font-weight: 700; }
+
+/* De veldregels van het contactformulier gelden niet in de hero */
+.rn-ha-keuze .rn-veld { display: block; margin: 0; }
+h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
+
+/* =====================================================================
+   Beweging: rustig en eenmalig. Alles is zichtbaar zonder JavaScript;
+   de klasse .js-anim komt er alleen bij zonder 'reduce motion'.
+   ===================================================================== */
+
+/* Hero: het keuzeformulier komt na de kop in beeld */
+.rn-ha-keuze > * { animation: rn-in 900ms 380ms var(--zacht) both; }
+
+/* Kaarten komen iets omhoog onder de muis */
+.kaart { transition: transform 400ms var(--zacht), box-shadow 400ms var(--zacht), border-color 200ms ease; }
+@media (hover: hover) {
+  .kaart:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
+  .kaart:not(.rn-card-uitgelicht):hover { border-color: var(--line-strong); }
+}
+
+/* Segmenten en keuzemenu: zachte kleurovergang */
+.rn-segment label { transition: background-color 250ms ease, color 250ms ease; }
+
+/* Brede foto onthult zich van boven naar beneden */
+.js-anim .foto[data-onthul] { clip-path: inset(12% 0 0 0 round var(--radius-xl)); opacity: .001; transition: clip-path 1100ms var(--zacht), opacity 500ms ease; }
+.js-anim .foto[data-onthul].in-beeld { clip-path: inset(0 0 0 0 round var(--radius-xl)); opacity: 1; }
+
+/* Extra vragen schuiven zacht in */
+.vragen-meer:not([hidden]) .rn-vraag { animation: rn-op 600ms var(--zacht) both; }
+.vragen-meer:not([hidden]) .rn-vraag:nth-child(2) { animation-delay: 50ms; }
+.vragen-meer:not([hidden]) .rn-vraag:nth-child(3) { animation-delay: 100ms; }
+.vragen-meer:not([hidden]) .rn-vraag:nth-child(4) { animation-delay: 150ms; }
+.vragen-meer:not([hidden]) .rn-vraag:nth-child(5) { animation-delay: 200ms; }
+.vragen-meer:not([hidden]) .rn-vraag:nth-child(6) { animation-delay: 250ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .kaart, .rn-segment label { transition: none; }
+  .rn-ha-keuze > *, .vragen-meer:not([hidden]) .rn-vraag { animation: none; }
+}
+
+/* Foto bij de vragen */
+.rn-vragen-foto { border-radius: var(--radius-xl); overflow: hidden; background: var(--noord-blauw-licht); }
+.rn-vragen-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 32% 60%; display: block; transition: transform 600ms cubic-bezier(.16,1,.3,1); }
+.rn-vragen-foto:hover img { transform: scale(1.025); }
+@media (min-width: 961px) { .vragen-kolom .rn-vragen-beeld { top: 108px; } }
+@media (prefers-reduced-motion: reduce) { .rn-vragen-foto img { transition: none; } }
+.split .lead a { color: var(--noord-blauw); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }

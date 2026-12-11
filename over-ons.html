@@ -13,8 +13,9 @@
     
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="images/logo.png" />
-    <link rel="apple-touch-icon" href="images/logo.png" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png" />
+    <link rel="apple-touch-icon" href="images/favicon-180.png" />
     
     <!-- SEO Meta Tags -->
     <title>Over RI&E Noord | Hogere veiligheidskundige uit Groningen</title>
@@ -28,7 +29,7 @@
     <meta property="og:description" content="Gecertificeerd hogere veiligheidskundige met ervaring in de industrie. RI&E opstellen en toetsen in Noord-Nederland." />
     <meta property="og:url" content="https://rienoord.nl/over-ons.html" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://rienoord.nl/images/logo.png" />
+    <meta property="og:image" content="https://rienoord.nl/images/deelafbeelding.png" />
     <meta property="og:locale" content="nl_NL" />
 
     <script type="application/ld+json">
@@ -73,65 +74,114 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="css/huisstijl.css?v=1" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=35" />
+    <script src="js/site.js?v=35" defer></script>
   </head>
   <body>
   <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
   <header class="rn-header">
-    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo.png" alt="RI&amp;E Noord" width="50" height="40" /></a>
-    <nav class="rn-nav" aria-label="Hoofdmenu">
+    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo-noord-wit.svg" alt="RI&amp;E Noord" width="139" height="40" /></a>
+    <nav class="rn-nav" id="rn-hoofdmenu" aria-label="Hoofdmenu">
       <a href="index.html">Home</a>
-      <a href="rie-groningen.html">RI&amp;E</a>
-      <a href="over-ons.html" aria-current="page">Over mij</a>
+      <div class="rn-nav-groep">
+        <button type="button" class="rn-nav-knop" aria-expanded="false" aria-controls="rn-nav-rie">RI&amp;E<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="rn-nav-menu" id="rn-nav-rie">
+          <p class="rn-nav-menu-kop">RI&amp;E per provincie</p>
+          <a href="rie-groningen.html"><span>RI&amp;E Groningen</span></a>
+          <a href="rie-friesland.html"><span>RI&amp;E Friesland</span></a>
+          <a href="rie-drenthe.html"><span>RI&amp;E Drenthe</span></a>
+        </div>
+      </div>
+      <a href="rie-toetsen.html">Toetsen</a>
+      <a href="over-ons.html" aria-current="page">Over ons</a>
       <a href="contact.html">Contact</a>
+      <a class="rn-btn rn-btn-primary rn-nav-cta" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </nav>
-    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking</a></div>
+    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <button type="button" class="rn-menu-knop" aria-expanded="false" aria-controls="rn-hoofdmenu" aria-label="Menu openen"><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span></button>
   </header>
 
   <main id="inhoud">
-    <section class="rn-paginakop">
-      <h1>Over RI&amp;E <em>Noord</em></h1>
-      <p class="intro">Gecertificeerd hogere veiligheidskundige in Noord-Nederland. Ik help bedrijven aan een veilige en gezonde werkplek.</p>
-    </section>
-
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Mijn aanpak</h2>
-      <div class="rn-tekst">
-        <p>RI&amp;E Noord is een eenmanszaak: u heeft van het eerste gesprek tot de nazorg met mij te maken. Elke RI&amp;E stem ik af op de situatie van uw organisatie, want elke werkplek heeft andere risico's.</p>
-        <p>Ik zorg ervoor dat uw RI&amp;E voldoet aan de Arbowet én werkbaar is in de praktijk. De veiligheid en gezondheid van uw medewerkers staat daarbij centraal.</p>
-        <p>Een veilige werkomgeving is de basis waarop uw organisatie kan groeien. Daarom werk ik samen met u en uw medewerkers aan maatregelen die ook op de lange termijn werken.</p>
+    <section class="rn-pk" aria-labelledby="kop-h">
+      <div class="rn-pk-tekst">
+        <h1 class="rn-ha-titel rn-pk-titel" id="kop-h">Over RI&amp;E <em>Noord</em></h1>
+        <p class="rn-pk-intro">RI&amp;E Noord helpt bedrijven in Noord-Nederland aan een veilige en gezonde werkplek, met een RI&amp;E die klopt en werkt. Gecertificeerd, persoonlijk en zonder jargon.</p>
+        <div class="rn-knoppen"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
+      <div class="rn-pk-beeld"><img src="images/foto/veiligheidshelm-overleg.jpg" alt="Witte veiligheidshelm op een vergadertafel, met op de achtergrond mensen met helmen in overleg" width="1600" height="896" fetchpriority="high" /></div>
     </section>
 
-    <section class="rn-sectie">
-      <h2 class="kop-1">Mijn achtergrond</h2>
-      <div class="rn-tekst">
-        <!-- TODO: HVK-certificaat Hobeon SKO 63798 is geldig t/m 12-05-2027. Na hercertificering controleren of nummer en tekst nog kloppen. -->
-        <p>Ik ben <strong>gecertificeerd hogere veiligheidskundige (HVK)</strong>, geregistreerd bij Hobeon SKO onder nummer 63798. Als hogere veiligheidskundige ben ik kerndeskundige volgens de Arbowet. Dat betekent dat ik een RI&amp;E niet alleen mag opstellen, maar ook mag <a href="rie-toetsen.html">toetsen</a>.</p>
-        <p>Sinds 2011 werk ik in de industrie aan kwaliteit, veiligheid, gezondheid en milieu. Ik ken de werkvloer dus van binnenuit: veiligheidsmanagementsystemen, milieuzorg volgens ISO 14001 en stap voor stap verbeteren in de praktijk. Die ervaring neem ik mee naar elke RI&amp;E.</p>
-        <h3 class="kop-3">Opleidingen</h3>
-        <ul class="rn-checklist">
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Hogere Veiligheidskunde (HVK), gecertificeerd</span></li>
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Middelbare Veiligheidskunde (MVK)</span></li>
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Lead auditor ISO 45001 (arbomanagement), ISO 14001 (milieumanagement) en OHSAS 18001</span></li>
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Chemische Technologie, Hanzehogeschool Groningen</span></li>
+  <div class="rn-ladder">
+    <section class="rn-trede">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Wat is RI&amp;E Noord?</h2>
+        <p class="rn-antwoord">Een kleine praktijk uit Groningen.</p>
+        <p>RI&amp;E Noord stelt RI&amp;E's op en toetst ze, voor bedrijven in Groningen, Friesland en Drenthe. Omdat het een eenmanszaak is, heeft u van begin tot eind één vast aanspreekpunt.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <div class="rn-paneel rn-paneel-blauw">
+          <p class="rn-paneel-kop">Eén aanspreekpunt voor:</p>
+          <ul class="rn-checklist">
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>het eerste gesprek</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>het bedrijfsbezoek</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>het rapport en het plan van aanpak</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>de nazorg</span></li>
         </ul>
-        <h3 class="kop-3">Werkgebied</h3>
-        <p>Ik werk voor bedrijven in <a href="rie-groningen.html">Groningen</a>, <a href="rie-friesland.html">Friesland</a> en <a href="rie-drenthe.html">Drenthe</a>. Opdrachten elders in Nederland zijn in overleg mogelijk.</p>
+        </div>
       </div>
     </section>
-
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Wat maakt RI&amp;E Noord anders?</h2>
-      <div class="rn-grid3">
-        <article class="rn-card"><h3 class="rn-card-title">Maatwerk</h3><p>Elke organisatie is anders. Ik lever een RI&amp;E die aansluit bij uw situatie en uw branche.</p></article>
-        <article class="rn-card"><h3 class="rn-card-title">Persoonlijke aanpak</h3><p>Directe communicatie en betrokkenheid. U heeft te maken met één aanspreekpunt gedurende het hele traject.</p></article>
-        <article class="rn-card"><h3 class="rn-card-title">Duidelijke rapportages</h3><p>Heldere en begrijpelijke rapporten met concrete, uitvoerbare adviezen. Geen ingewikkeld jargon.</p></article>
-        <article class="rn-card"><h3 class="rn-card-title">Praktisch en resultaatgericht</h3><p>Focus op werkbare maatregelen die de veiligheid in uw organisatie echt verbeteren.</p></article>
+    <section class="rn-trede rn-trede-om">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Waarom kan ik RI&amp;E Noord vertrouwen?</h2>
+        <p class="rn-antwoord">Gecertificeerd én uit de praktijk.</p>
+        <p>Elke RI&amp;E wordt gemaakt door een gecertificeerd hogere veiligheidskundige: een kerndeskundige volgens de Arbowet, die een RI&amp;E ook mag <a href="rie-toetsen.html">toetsen</a>. Met jarenlange ervaring in de industrie, dus met oog voor wat er op de werkvloer echt gebeurt.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <div class="rn-pas">
+          <!-- TODO: HVK-certificaat Hobeon SKO 63798 is geldig t/m 12-05-2027. Na hercertificering datum en nummer controleren. -->
+          <div class="rn-pas-kop"><span class="rn-pas-soort">Certificaat</span><span class="rn-check-dot"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span></div>
+          <p class="rn-pas-titel">Gecertificeerd hogere veiligheidskundige</p>
+          <dl>
+            <div><dt>Afgegeven door</dt><dd>Hobeon SKO</dd></div>
+            <div><dt>Nummer</dt><dd>63798</dd></div>
+            <div><dt>Geldig tot</dt><dd>12-05-2027</dd></div>
+            <div><dt>Bevoegd voor</dt><dd>RI&amp;E opstellen en toetsen</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
+    <section class="rn-trede">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Hoe ziet mijn RI&amp;E eruit?</h2>
+        <p class="rn-antwoord">Praktisch en zonder jargon.</p>
+        <p>Uw RI&amp;E voldoet aan de Arbowet én is werkbaar in de praktijk, met maatregelen die ook op de lange termijn werken.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <ul class="rn-gebied">
+          <li class=""><span class="rn-gebied-regio">Maatwerk</span><span class="rn-gebied-plaatsen">Afgestemd op uw situatie en branche</span></li>
+          <li class=""><span class="rn-gebied-regio">Persoonlijk</span><span class="rn-gebied-plaatsen">Eén aanspreekpunt, het hele traject</span></li>
+          <li class=""><span class="rn-gebied-regio">Duidelijk</span><span class="rn-gebied-plaatsen">Rapporten met concrete adviezen</span></li>
+          <li class=""><span class="rn-gebied-regio">Praktisch</span><span class="rn-gebied-plaatsen">Maatregelen die de werkvloer echt veiliger maken</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="rn-trede rn-trede-om">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Waar werkt RI&amp;E Noord?</h2>
+        <p class="rn-antwoord">In heel Noord-Nederland.</p>
+        <p>Vanuit Groningen-stad, in de drie noordelijke provincies. Opdrachten elders in Nederland zijn in overleg mogelijk.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <ul class="rn-gebied">
+          <li class="rn-gebied-breed rn-gebied-thuis"><span class="rn-gebied-regio">Vestiging</span><span class="rn-gebied-plaatsen"><a href="rie-groningen.html">RI&amp;E Groningen</a></span></li>
+          <li class=""><span class="rn-gebied-regio">Provincie</span><span class="rn-gebied-plaatsen"><a href="rie-friesland.html">RI&amp;E Friesland</a></span></li>
+          <li class=""><span class="rn-gebied-regio">Provincie</span><span class="rn-gebied-plaatsen"><a href="rie-drenthe.html">RI&amp;E Drenthe</a></span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
 
-    <section class="rn-cta">
+    <section class="rn-cta" data-onthul>
       <h2 class="kop-1">Zullen we kennismaken?</h2>
       <div class="rn-cta-side">
         <p>Een vrijblijvend gesprek over uw bedrijf. U hoort binnen 2 werkdagen van mij.</p>
@@ -143,7 +193,7 @@
 
   <footer class="rn-footer">
     <div class="rn-footer-merk">
-      <span class="rn-footer-logo"><img src="images/logo.png" alt="RI&amp;E Noord" width="60" height="48" loading="lazy" /></span>
+      <span class="rn-footer-logo"><img src="images/logo-noord-blauw.svg" alt="RI&amp;E Noord" width="152" height="44" loading="lazy" /></span>
       <p class="rn-footer-slogan">Veilig werken begint met inzicht.</p>
     </div>
     <div class="rn-footer-kolom">
@@ -153,7 +203,7 @@
         <li><a href="rie-friesland.html">RI&amp;E Friesland</a></li>
         <li><a href="rie-drenthe.html">RI&amp;E Drenthe</a></li>
         <li><a href="rie-toetsen.html">RI&amp;E laten toetsen</a></li>
-        <li><a href="over-ons.html">Over mij</a></li>
+        <li><a href="over-ons.html">Over ons</a></li>
       </ul>
     </div>
     <div class="rn-footer-kolom">

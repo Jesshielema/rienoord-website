@@ -13,8 +13,9 @@
     
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="images/logo.png" />
-    <link rel="apple-touch-icon" href="images/logo.png" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png" />
+    <link rel="apple-touch-icon" href="images/favicon-180.png" />
 
     <!-- SEO Meta Tags -->
     <title>RI&E laten toetsen | Gecertificeerd kerndeskundige | RI&E Noord</title>
@@ -25,7 +26,7 @@
     <!-- Open Graph / Social Media -->
     <meta property="og:title" content="RI&E laten toetsen | RI&E Noord" />
     <meta property="og:description" content="Uw RI&E laten toetsen door een gecertificeerd hogere veiligheidskundige. Voor bedrijven in Groningen, Friesland en Drenthe." />
-    <meta property="og:image" content="https://rienoord.nl/images/logo.png" />
+    <meta property="og:image" content="https://rienoord.nl/images/deelafbeelding.png" />
     <meta property="og:url" content="https://rienoord.nl/rie-toetsen.html" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="nl_NL" />
@@ -96,82 +97,202 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="css/huisstijl.css?v=1" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=35" />
+    <script src="js/site.js?v=35" defer></script>
   </head>
   <body>
   <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
   <header class="rn-header">
-    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo.png" alt="RI&amp;E Noord" width="50" height="40" /></a>
-    <nav class="rn-nav" aria-label="Hoofdmenu">
+    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo-noord-wit.svg" alt="RI&amp;E Noord" width="139" height="40" /></a>
+    <nav class="rn-nav" id="rn-hoofdmenu" aria-label="Hoofdmenu">
       <a href="index.html">Home</a>
-      <a href="rie-groningen.html">RI&amp;E</a>
-      <a href="over-ons.html">Over mij</a>
+      <div class="rn-nav-groep">
+        <button type="button" class="rn-nav-knop" aria-expanded="false" aria-controls="rn-nav-rie">RI&amp;E<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="rn-nav-menu" id="rn-nav-rie">
+          <p class="rn-nav-menu-kop">RI&amp;E per provincie</p>
+          <a href="rie-groningen.html"><span>RI&amp;E Groningen</span></a>
+          <a href="rie-friesland.html"><span>RI&amp;E Friesland</span></a>
+          <a href="rie-drenthe.html"><span>RI&amp;E Drenthe</span></a>
+        </div>
+      </div>
+      <a href="rie-toetsen.html" aria-current="page">Toetsen</a>
+      <a href="over-ons.html">Over ons</a>
       <a href="contact.html">Contact</a>
+      <a class="rn-btn rn-btn-primary rn-nav-cta" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </nav>
-    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking</a></div>
+    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <button type="button" class="rn-menu-knop" aria-expanded="false" aria-controls="rn-hoofdmenu" aria-label="Menu openen"><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span></button>
   </header>
 
   <main id="inhoud">
-    <section class="rn-paginakop">
-      <h1>RI&amp;E laten <em>toetsen</em></h1>
-      <p class="intro">Heeft u meer dan 25 medewerkers, of gebruikt u geen erkend branche-instrument? Dan moet uw RI&amp;E getoetst worden. Als gecertificeerd hogere veiligheidskundige doe ik dat voor u. Simpel, zonder poespas.</p>
-      <div class="rn-knoppen"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="rn-btn rn-btn-outline" href="#werkwijze">Hoe werkt het?</a></div>
+    <section class="rn-pk" aria-labelledby="kop-h">
+      <div class="rn-pk-tekst">
+        <h1 class="rn-ha-titel rn-pk-titel" id="kop-h">RI&amp;E laten <em>toetsen</em></h1>
+        <p class="rn-pk-intro">Heeft u meer dan 25 medewerkers, of gebruikt u geen erkend branche-instrument? Dan moet uw RI&amp;E getoetst worden door een gecertificeerd kerndeskundige. Dat doe ik voor u.</p>
+        <div class="rn-knoppen"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+      <div class="rn-pk-beeld"><img src="images/foto/brandblussers-controle.jpg" alt="Rij brandblussers die worden gecontroleerd, met een klembord en pen op de voorgrond" width="1600" height="808" fetchpriority="high" /></div>
     </section>
+
+    <section class="rn-kop-split rn-kop-split-start rn-toets-keuze">
+      <div>
+        <h2 class="kop-1">Moet uw RI&amp;E getoetst worden?</h2>
+        <p class="intro">Beantwoord twee korte vragen, dan weet u waar u staat.</p>
+      </div>
+        <div class="rn-paneel rn-kh-paneel">
+        <div class="rn-keuzehulp" data-keuzehulp aria-live="polite">
+          <div class="rn-kh-kop">
+            <p class="rn-kh-label">Keuzehulp: moet mijn RI&amp;E getoetst worden?</p>
+            <ol class="rn-kh-voortgang" aria-hidden="true"><li class="actief"></li><li></li><li></li></ol>
+          </div>
+          <div class="rn-kh-stap" data-stap="start">
+            <p class="rn-kh-teller">Vraag 1 van 2</p>
+            <h3 class="rn-kh-vraag" tabindex="-1">Hoeveel medewerkers heeft u?</h3>
+            <div class="rn-kh-opties">
+              <button type="button" class="rn-kh-optie" data-naar="branche" data-antwoord="25 of minder medewerkers"><span>25 of minder</span><span class="rn-kh-optie-pijl"><svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+              <button type="button" class="rn-kh-optie" data-naar="uit-groot" data-antwoord="Meer dan 25 medewerkers"><span>Meer dan 25</span><span class="rn-kh-optie-pijl"><svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            </div>
+          </div>
+          <div class="rn-kh-stap" data-stap="branche" hidden>
+            <p class="rn-kh-teller">Vraag 2 van 2</p>
+            <h3 class="rn-kh-vraag" tabindex="-1">Gebruikt u een erkend branche-instrument?</h3>
+            <p class="rn-kh-tekst">Welke instrumenten erkend zijn, staat op <a href="https://www.rie.nl" rel="noopener" target="_blank">rie.nl</a>.</p>
+            <div class="rn-kh-opties">
+              <button type="button" class="rn-kh-optie" data-naar="uit-geen" data-antwoord="Met erkend branche-instrument"><span>Ja</span><span class="rn-kh-optie-pijl"><svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+              <button type="button" class="rn-kh-optie" data-naar="uit-branche" data-antwoord="Zonder erkend branche-instrument"><span>Nee</span><span class="rn-kh-optie-pijl"><svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+              <button type="button" class="rn-kh-optie rn-kh-optie-breed" data-naar="uit-onbekend" data-antwoord="Niet zeker over het branche-instrument"><span>Weet ik niet</span><span class="rn-kh-optie-pijl"><svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+            </div>
+            <button type="button" class="rn-kh-terug">Vorige vraag</button>
+          </div>
+          <div class="rn-kh-stap rn-kh-uitkomst rn-kh-uitkomst-ja" data-stap="uit-groot" hidden>
+            <p class="rn-kh-pad" aria-label="Uw antwoorden"></p>
+            <span class="rn-kh-badge"><span aria-hidden="true">!</span></span>
+            <h3 class="rn-kh-vraag" tabindex="-1">Toetsing is verplicht</h3>
+            <p class="rn-kh-tekst">Bij meer dan 25 medewerkers moet een gecertificeerd kerndeskundige uw RI&amp;E toetsen. Dat doe ik voor u.</p>
+            <div class="rn-kh-acties">
+              <a class="rn-btn rn-btn-primary" href="contact.html?dienst=toetsen&amp;medewerkers=Meer%20dan%2025">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <button type="button" class="rn-kh-opnieuw">Opnieuw beginnen</button>
+            </div>
+          </div>
+          <div class="rn-kh-stap rn-kh-uitkomst rn-kh-uitkomst-ja" data-stap="uit-branche" hidden>
+            <p class="rn-kh-pad" aria-label="Uw antwoorden"></p>
+            <span class="rn-kh-badge"><span aria-hidden="true">!</span></span>
+            <h3 class="rn-kh-vraag" tabindex="-1">Toetsing is verplicht</h3>
+            <p class="rn-kh-tekst">Zonder erkend branche-instrument moet uw RI&amp;E getoetst worden, ook bij 25 medewerkers of minder. Dat doe ik voor u.</p>
+            <div class="rn-kh-acties">
+              <a class="rn-btn rn-btn-primary" href="contact.html?dienst=toetsen">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <button type="button" class="rn-kh-opnieuw">Opnieuw beginnen</button>
+            </div>
+          </div>
+          <div class="rn-kh-stap rn-kh-uitkomst rn-kh-uitkomst-nee" data-stap="uit-geen" hidden>
+            <p class="rn-kh-pad" aria-label="Uw antwoorden"></p>
+            <span class="rn-kh-badge"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span>
+            <h3 class="rn-kh-vraag" tabindex="-1">Geen toetsing nodig</h3>
+            <p class="rn-kh-tekst">Met 25 medewerkers of minder en een erkend branche-instrument hoeft uw RI&amp;E niet getoetst te worden. Hulp nodig bij het opstellen of bijwerken? Dan kom ik langs.</p>
+            <div class="rn-kh-acties">
+              <a class="rn-btn rn-btn-primary" href="contact.html?dienst=opstellen">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <button type="button" class="rn-kh-opnieuw">Opnieuw beginnen</button>
+            </div>
+          </div>
+          <div class="rn-kh-stap rn-kh-uitkomst rn-kh-uitkomst-twijfel" data-stap="uit-onbekend" hidden>
+            <p class="rn-kh-pad" aria-label="Uw antwoorden"></p>
+            <span class="rn-kh-badge"><span aria-hidden="true">?</span></span>
+            <h3 class="rn-kh-vraag" tabindex="-1">Dat zoek ik voor u uit</h3>
+            <p class="rn-kh-tekst">In een kort gesprek kijk ik met u welk instrument bij uw bedrijf past, en of toetsing nodig is.</p>
+            <div class="rn-kh-acties">
+              <a class="rn-btn rn-btn-primary" href="contact.html?dienst=toetsen">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <button type="button" class="rn-kh-opnieuw">Opnieuw beginnen</button>
+            </div>
+          </div>
+        </div>
+        <noscript><style>.rn-keuzehulp { display: none; }</style>
+        <div class="rn-paneel">
+          <div class="rn-beslis">
+            <p class="rn-beslis-vraag">Hoeveel medewerkers heeft u?</p>
+            <div class="rn-beslis-takken">
+              <div class="rn-beslis-tak">
+                <span class="rn-beslis-keuze">Meer dan 25</span>
+                <p class="rn-beslis-uitkomst rn-uitkomst-ja">Toetsing verplicht</p>
+              </div>
+              <div class="rn-beslis-tak">
+                <span class="rn-beslis-keuze">25 of minder</span>
+                <p class="rn-beslis-vraag">Gebruikt u een erkend branche-instrument?</p>
+                <div class="rn-beslis-takken">
+                  <div class="rn-beslis-tak">
+                    <span class="rn-beslis-keuze">Nee</span>
+                    <p class="rn-beslis-uitkomst rn-uitkomst-ja">Toetsing verplicht</p>
+                  </div>
+                  <div class="rn-beslis-tak">
+                    <span class="rn-beslis-keuze">Ja</span>
+                    <p class="rn-beslis-uitkomst rn-uitkomst-nee">Geen toetsing nodig</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </noscript>
+        </div>
+    </section>
+
+  <div class="rn-ladder">
+    <section id="werkwijze" class="rn-trede">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Hoe werkt de toetsing?</h2>
+        <p class="rn-antwoord">In vijf stappen.</p>
+        <p>Ik kijk of uw RI&amp;E volledig is, of hij klopt met de praktijk in uw bedrijf en of het plan van aanpak de risico's echt aanpakt.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <ol class="rn-steps rn-steps-verticaal ">
+          <li><h3 class="kop-3">Aanleveren</h3><p>U stuurt mij uw RI&amp;E en het plan van aanpak.</p></li>
+          <li><h3 class="kop-3">Beoordelen</h3><p>Ik controleer of alle risico's in beeld zijn, goed zijn beoordeeld en of de maatregelen passen.</p></li>
+          <li><h3 class="kop-3">Praktijk</h3><p>Waar nodig kom ik langs om te zien of de RI&amp;E aansluit bij de werkvloer.</p></li>
+          <li><h3 class="kop-3">Terugkoppeling</h3><p>U hoort wat goed is en wat er ontbreekt of beter moet.</p></li>
+          <li><h3 class="kop-3">Afronden</h3><p>Na eventuele aanvullingen rond ik de toetsing af.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="rn-trede rn-trede-om">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Wat stuur ik, en wat krijg ik terug?</h2>
+        <p class="rn-antwoord">Uw RI&amp;E erin, een helder oordeel eruit.</p>
+        <p>U levert aan wat u al heeft. U krijgt een schriftelijk oordeel terug, met duidelijke punten en zonder jargon.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <div class="rn-heenterug">
+          <div class="rn-paneel">
+            <p class="rn-paneel-kop">U levert aan</p>
+            <ul>
+              <li>uw RI&amp;E en het plan van aanpak</li>
+              <li>een korte beschrijving van uw bedrijf: werk, medewerkers en locaties</li>
+              <li>eerdere onderzoeken, bijvoorbeeld naar geluid of gevaarlijke stoffen</li>
+            </ul>
+          </div>
+          <span class="rn-heenterug-pijl" aria-hidden="true"><svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div class="rn-paneel rn-paneel-blauw">
+            <p class="rn-paneel-kop">U krijgt terug</p>
+            <ul class="rn-checklist">
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>een schriftelijk toetsingsoordeel</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>duidelijke punten om aan te vullen</span></li>
+          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 822 642" class="rn-check" aria-hidden="true" focusable="false"><path d="M696.517 0H705.177C710.797 1.84464 715.187 4.32884 719.807 7.99315C734.307 19.5064 812.817 97.3152 819.097 109.968C820.117 112.023 820.807 114.045 821.387 116.256V124.685C816.087 141.57 783.917 169.815 770.327 183.415L696.157 257.653L470.387 483.585L364.947 589.109C354.427 599.639 324.767 632.376 313.517 638.444C307.257 641.822 300.917 642.467 294.107 640.276C277.117 634.81 242.307 592.975 226.697 578.931L226.067 578.013L77.6568 429.206L32.1267 383.457C21.9767 373.277 8.31677 362.279 2.28677 349.43C-3.25323 337.472 1.96675 326.675 10.5167 317.846C40.5567 286.84 71.0168 255.682 102.547 226.213C108.017 221.096 122.427 217.101 128.977 221.695C149.907 236.362 168.747 257.72 186.967 275.956L265.987 355.134C275.227 364.396 287.677 378.344 298.317 385.212C303.887 388.81 313.357 378.289 317.487 374.139C380.107 312.216 442.277 249.844 504.007 187.028C541.577 148.301 579.467 109.889 617.687 71.7969C637.037 52.3208 656.257 32.4448 675.977 13.3372C682.287 7.22596 688.187 2.89374 696.517 0Z" fill="currentColor"/></svg></span><span>na de aanvullingen: een getoetste RI&amp;E</span></li>
+        </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rn-trede">
+      <div class="rn-trede-tekst">
+        <h2 class="rn-trede-vraag"><span class="rn-vraagteken"><svg viewBox="0 0 24 24" class="" aria-hidden="true" focusable="false"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.1 2.6c-.8.4-1.3 1.1-1.3 2v.7M12 17.6v.01" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Heeft u nog geen RI&amp;E?</h2>
+        <p class="rn-antwoord">Dan stel ik hem eerst op.</p>
+        <p>Is uw RI&amp;E sterk verouderd of ontbreekt hij? Dan maak ik hem voor u en toets ik hem daarna. U heeft één aanspreekpunt voor het hele traject, in <a href="rie-groningen.html">Groningen</a>, <a href="rie-friesland.html">Friesland</a> en <a href="rie-drenthe.html">Drenthe</a>.</p>
+      </div>
+      <div class="rn-trede-schema">
+        <figure class="rn-foto"><img src="images/foto/nooduitgang.jpg" alt="Groen nooduitgangbord aan een geel hekwerk in een productiehal" width="1600" height="893" loading="lazy" decoding="async" sizes="(max-width: 860px) 100vw, 560px" /></figure>
+      </div>
+    </section>
+  </div>
 
     <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Wanneer is toetsing verplicht?</h2>
-      <div class="rn-tekst">
-        <p>De Arbowet schrijft voor dat een gecertificeerd kerndeskundige of arbodienst uw risico-inventarisatie en -evaluatie (RI&amp;E) beoordeelt. Die toetsing is verplicht als:</p>
-        <ul>
-          <li>u <strong>meer dan 25 medewerkers</strong> heeft, of</li>
-          <li>u 25 medewerkers of minder heeft, maar <strong>geen erkend RI&amp;E-instrument</strong> van uw branche gebruikt.</li>
-        </ul>
-        <p>Heeft u 25 medewerkers of minder en werkt u met een erkend branche-instrument? Dan hoeft de RI&amp;E niet getoetst te worden. Welke instrumenten erkend zijn, ziet u op <a href="https://www.rie.nl" rel="noopener" target="_blank">rie.nl</a>. Twijfelt u wat voor uw bedrijf geldt? Vraag het gerust, dan zoek ik het voor u uit.</p>
-      </div>
-    </section>
-
-    <section class="rn-sectie" id="werkwijze">
-      <h2 class="kop-1">Hoe werkt de toetsing?</h2>
-      <p class="rn-sectie-intro">Bij de toetsing kijk ik of uw RI&amp;E volledig is, of hij klopt met de praktijk in uw bedrijf en of het plan van aanpak de risico's echt aanpakt.</p>
-      <ol class="rn-steps">
-        <li><h3 class="kop-3">Aanleveren</h3><p>U stuurt mij uw RI&amp;E en het plan van aanpak.</p></li>
-        <li><h3 class="kop-3">Beoordelen</h3><p>Ik controleer of alle risico's in beeld zijn, of ze goed zijn beoordeeld en of de maatregelen passen.</p></li>
-        <li><h3 class="kop-3">Kennismaken met de praktijk</h3><p>Waar nodig kom ik langs om te zien of de RI&amp;E aansluit bij wat er op de werkvloer gebeurt.</p></li>
-        <li><h3 class="kop-3">Terugkoppeling</h3><p>U hoort van mij wat goed is en wat er ontbreekt of beter moet.</p></li>
-        <li><h3 class="kop-3">Afronden</h3><p>Na eventuele aanvullingen rond ik de toetsing af.</p></li>
-      </ol>
-    </section>
-
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Wat levert u aan?</h2>
-      <div class="rn-tekst">
-        <ul>
-          <li>uw RI&amp;E en het plan van aanpak;</li>
-          <li>een korte beschrijving van uw bedrijf: werkzaamheden, aantal medewerkers en locaties;</li>
-          <li>eventuele aanvullende onderzoeken die u al heeft laten doen, bijvoorbeeld naar geluid of gevaarlijke stoffen.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="rn-sectie">
-      <h2 class="kop-1">Wat krijgt u terug?</h2>
-      <div class="rn-tekst">
-        <ul class="rn-checklist">
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>een schriftelijk toetsingsoordeel over uw RI&amp;E en plan van aanpak;</span></li>
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>duidelijke punten wat er aangevuld of verbeterd moet worden, zonder jargon;</span></li>
-          <li><span class="rn-check-dot rn-check-dot-sm"><svg viewBox="0 0 24 24" class="rn-check" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>na de aanvullingen: een getoetste RI&amp;E waarmee u voldoet aan de Arbowet.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Opstellen én toetsen</h2>
-      <div class="rn-tekst">
-        <p>Heeft u nog geen RI&amp;E, of is hij sterk verouderd? Dan kan ik de RI&amp;E ook voor u opstellen en daarna toetsen. U heeft dan één aanspreekpunt voor het hele traject. Bekijk wat dat inhoudt voor bedrijven in <a href="rie-groningen.html">Groningen</a>, <a href="rie-friesland.html">Friesland</a> en <a href="rie-drenthe.html">Drenthe</a>.</p>
-      </div>
-    </section>
-
-    <section class="rn-sectie">
       <h2 class="kop-1">Veelgestelde vragen over toetsing</h2>
       <div class="rn-vragen">
         <details class="rn-vraag" open>
@@ -193,7 +314,7 @@
       </div>
     </section>
 
-    <section class="rn-cta">
+    <section class="rn-cta" data-onthul>
       <h2 class="kop-1">Zullen we kennismaken?</h2>
       <div class="rn-cta-side">
         <p>Een vrijblijvend gesprek over uw bedrijf. U hoort binnen 2 werkdagen van mij.</p>
@@ -205,7 +326,7 @@
 
   <footer class="rn-footer">
     <div class="rn-footer-merk">
-      <span class="rn-footer-logo"><img src="images/logo.png" alt="RI&amp;E Noord" width="60" height="48" loading="lazy" /></span>
+      <span class="rn-footer-logo"><img src="images/logo-noord-blauw.svg" alt="RI&amp;E Noord" width="152" height="44" loading="lazy" /></span>
       <p class="rn-footer-slogan">Veilig werken begint met inzicht.</p>
     </div>
     <div class="rn-footer-kolom">
@@ -215,7 +336,7 @@
         <li><a href="rie-friesland.html">RI&amp;E Friesland</a></li>
         <li><a href="rie-drenthe.html">RI&amp;E Drenthe</a></li>
         <li><a href="rie-toetsen.html">RI&amp;E laten toetsen</a></li>
-        <li><a href="over-ons.html">Over mij</a></li>
+        <li><a href="over-ons.html">Over ons</a></li>
       </ul>
     </div>
     <div class="rn-footer-kolom">

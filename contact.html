@@ -13,8 +13,9 @@
     
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href="images/logo.png" />
-    <link rel="apple-touch-icon" href="images/logo.png" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png" />
+    <link rel="apple-touch-icon" href="images/favicon-180.png" />
     
     <!-- SEO Meta Tags -->
     <title>Contact RI&E Noord | Vrijblijvend een offerte aanvragen</title>
@@ -32,74 +33,130 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="css/huisstijl.css?v=1" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=35" />
+    <script src="js/site.js?v=35" defer></script>
   </head>
   <body>
   <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
   <header class="rn-header">
-    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo.png" alt="RI&amp;E Noord" width="50" height="40" /></a>
-    <nav class="rn-nav" aria-label="Hoofdmenu">
+    <a class="rn-logo" href="index.html" aria-label="RI&amp;E Noord, naar de homepage"><img src="images/logo-noord-wit.svg" alt="RI&amp;E Noord" width="139" height="40" /></a>
+    <nav class="rn-nav" id="rn-hoofdmenu" aria-label="Hoofdmenu">
       <a href="index.html">Home</a>
-      <a href="rie-groningen.html">RI&amp;E</a>
-      <a href="over-ons.html">Over mij</a>
+      <div class="rn-nav-groep">
+        <button type="button" class="rn-nav-knop" aria-expanded="false" aria-controls="rn-nav-rie">RI&amp;E<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="rn-nav-menu" id="rn-nav-rie">
+          <p class="rn-nav-menu-kop">RI&amp;E per provincie</p>
+          <a href="rie-groningen.html"><span>RI&amp;E Groningen</span></a>
+          <a href="rie-friesland.html"><span>RI&amp;E Friesland</span></a>
+          <a href="rie-drenthe.html"><span>RI&amp;E Drenthe</span></a>
+        </div>
+      </div>
+      <a href="rie-toetsen.html">Toetsen</a>
+      <a href="over-ons.html">Over ons</a>
       <a href="contact.html" aria-current="page">Contact</a>
+      <a class="rn-btn rn-btn-primary rn-nav-cta" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </nav>
-    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking</a></div>
+    <div class="rn-header-cta"><a class="rn-btn rn-btn-primary" href="contact.html">Plan een kennismaking<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <button type="button" class="rn-menu-knop" aria-expanded="false" aria-controls="rn-hoofdmenu" aria-label="Menu openen"><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span><span class="rn-menu-streep"></span></button>
   </header>
 
   <main id="inhoud">
-    <section class="rn-paginakop">
-      <h1>Contact</h1>
-      <p class="intro">Heeft u vragen over de RI&amp;E of wilt u een vrijblijvende offerte? Vul het formulier in, dan neem ik binnen 2 werkdagen contact met u op.</p>
-    </section>
-
-    <section class="rn-sectie rn-sectie-zacht">
-      <h2 class="kop-1">Plan een kennismaking</h2>
-      <div class="rn-contact">
-        <form id="contactForm" name="contact" method="POST" action="/success.html" data-netlify="true" data-netlify-honeypot="bot-field" class="rn-form">
+    <section class="rn-pk rn-pk-contact" aria-labelledby="kop-h">
+      <div class="rn-pk-tekst">
+        <h1 class="rn-ha-titel rn-pk-titel" id="kop-h"><em>Contact</em></h1>
+        <h2 class="kop-3">Zo gaat het verder</h2>
+        <ol class="rn-steps rn-steps-verticaal ">
+          <li><h3 class="kop-3">U stuurt uw aanvraag</h3><p>Met het formulier of per e-mail.</p></li>
+          <li><h3 class="kop-3">Ik neem contact op</h3><p>Binnen 2 werkdagen, telefonisch of per e-mail.</p></li>
+          <li><h3 class="kop-3">Kennismaking</h3><p>We bespreken uw bedrijf en wat u nodig heeft.</p></li>
+          <li><h3 class="kop-3">Offerte op maat</h3><p>U weet vooraf waar u aan toe bent.</p></li>
+        </ol>
+        <p class="rn-mailregel">Liever mailen? <a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a><br />Bereikbaar op werkdagen van 09:00 tot 17:00.</p>
+      </div>
+      <div class="rn-form-kaart" id="formulier">
+        <h2 class="kop-3">Vrijblijvend kennismaken</h2>
+        <form id="contactForm" name="contact" method="POST" action="/success.html" data-netlify="true" data-netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="contact" />
           <p class="rn-verborgen">
             <label>Niet invullen: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
           </p>
-          <div class="rn-veld">
-            <label for="companyName">Bedrijfsnaam</label>
-            <input id="companyName" name="bedrijfsnaam" type="text" placeholder="Uw bedrijfsnaam" autocomplete="organization" />
+          <div class="rn-veld-rij">
+            <div class="rn-veld">
+              <label for="name">Naam*</label>
+              <input id="name" name="naam" type="text" placeholder="Voor- en achternaam" autocomplete="name" required />
+            </div>
+            <div class="rn-veld">
+              <label for="companyName">Bedrijfsnaam</label>
+              <input id="companyName" name="bedrijfsnaam" type="text" placeholder="Uw bedrijfsnaam" autocomplete="organization" />
+            </div>
+          </div>
+          <div class="rn-veld-rij">
+            <div class="rn-veld">
+              <label for="email">E-mailadres*</label>
+              <input id="email" name="email" type="email" placeholder="uw.email@bedrijf.nl" autocomplete="email" required />
+            </div>
+            <div class="rn-veld">
+              <label for="phone">Telefoonnummer*</label>
+              <input id="phone" name="telefoonnummer" type="tel" placeholder="Uw telefoonnummer" autocomplete="tel" required />
+            </div>
+          </div>
+          <div class="rn-veld-rij">
+            <div class="rn-veld">
+              <label for="dienst">Waar kan ik u mee helpen?</label>
+              <span class="rn-select"><select id="dienst" name="dienst">
+                <option value="">Maak een keuze</option>
+                <option value="opstellen">RI&amp;E opstellen</option>
+                <option value="toetsen">RI&amp;E laten toetsen</option>
+                <option value="bijwerken">RI&amp;E bijwerken</option>
+                <option value="anders">Iets anders</option>
+              </select></span>
+            </div>
+            <div class="rn-veld">
+              <label for="medewerkers">Aantal medewerkers</label>
+              <span class="rn-select"><select id="medewerkers" name="medewerkers">
+                <option value="">Maak een keuze</option>
+                <option value="1 tot 10">1 tot 10</option>
+                <option value="11 tot 25">11 tot 25</option>
+                <option value="Meer dan 25">Meer dan 25</option>
+              </select></span>
+            </div>
           </div>
           <div class="rn-veld">
-            <label for="name">Naam*</label>
-            <input id="name" name="naam" type="text" placeholder="Voor- en achternaam" autocomplete="name" required />
-          </div>
-          <div class="rn-veld">
-            <label for="email">E-mailadres*</label>
-            <input id="email" name="email" type="email" placeholder="uw.email@bedrijf.nl" autocomplete="email" required />
-          </div>
-          <div class="rn-veld">
-            <label for="phone">Telefoonnummer*</label>
-            <input id="phone" name="telefoonnummer" type="tel" placeholder="06 12345678" autocomplete="tel" required />
-          </div>
-          <div class="rn-veld">
-            <label for="subject">Onderwerp of interessegebied</label>
-            <input id="subject" name="onderwerp" type="text" placeholder="Waarmee kan ik u helpen?" />
+            <label for="subject">Onderwerp</label>
+            <input id="subject" name="onderwerp" type="text" placeholder="Bijvoorbeeld: RI&amp;E opstellen of toetsen" />
           </div>
           <div class="rn-veld">
             <label for="message">Bericht (optioneel)</label>
-            <textarea id="message" name="bericht" rows="6" placeholder="Vertel kort iets over uw bedrijf, het aantal medewerkers of uw vraag"></textarea>
+            <textarea id="message" name="bericht" rows="4" placeholder="Vertel kort iets over uw bedrijf, het aantal medewerkers of uw vraag"></textarea>
           </div>
-          <button type="submit" class="rn-btn rn-btn-primary">Verstuur aanvraag<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="submit" class="rn-btn rn-btn-primary">Verstuur<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <p class="rn-form-voet">Velden met * zijn verplicht.</p>
         </form>
-        <aside class="rn-card rn-contact-info" aria-label="Direct contact">
-          <h2 class="kop-3">Direct contact</h2>
-          <p><strong>E-mail:</strong> <a href="mailto:rienoord@gmail.com">rienoord@gmail.com</a></p>
-          <p><strong>Bereikbaar:</strong> ma–vr 09:00–17:00</p>
-          <p>U hoort binnen 2 werkdagen van mij.</p>
-        </aside>
       </div>
     </section>
+
+    <script>
+      // Keuze uit het formulier op de homepage overnemen (alleen waarden uit de vaste lijst)
+      (function () {
+        var p = new URLSearchParams(location.search);
+        var vast = {
+          dienst: ['opstellen', 'toetsen', 'bijwerken', 'anders'],
+          medewerkers: ['1 tot 10', '11 tot 25', 'Meer dan 25']
+        };
+        var ingevuld = false;
+        Object.keys(vast).forEach(function (naam) {
+          var waarde = p.get(naam);
+          var veld = document.getElementById(naam);
+          if (veld && waarde && vast[naam].indexOf(waarde) !== -1) { veld.value = waarde; ingevuld = true; }
+        });
+        if (ingevuld) { var n = document.getElementById('name'); if (n) n.focus({ preventScroll: true }); }
+      })();
+    </script>
   </main>
 
   <footer class="rn-footer">
     <div class="rn-footer-merk">
-      <span class="rn-footer-logo"><img src="images/logo.png" alt="RI&amp;E Noord" width="60" height="48" loading="lazy" /></span>
+      <span class="rn-footer-logo"><img src="images/logo-noord-blauw.svg" alt="RI&amp;E Noord" width="152" height="44" loading="lazy" /></span>
       <p class="rn-footer-slogan">Veilig werken begint met inzicht.</p>
     </div>
     <div class="rn-footer-kolom">
@@ -109,7 +166,7 @@
         <li><a href="rie-friesland.html">RI&amp;E Friesland</a></li>
         <li><a href="rie-drenthe.html">RI&amp;E Drenthe</a></li>
         <li><a href="rie-toetsen.html">RI&amp;E laten toetsen</a></li>
-        <li><a href="over-ons.html">Over mij</a></li>
+        <li><a href="over-ons.html">Over ons</a></li>
       </ul>
     </div>
     <div class="rn-footer-kolom">
