@@ -203,9 +203,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&amp;family=Unbounded:wght@500;600;700&amp;display=swap" />
-    <link rel="stylesheet" href="css/huisstijl.css?v=35" />
-    <script src="js/site.js?v=35" defer></script>
-    <link rel="stylesheet" href="css/home.css?v=35" />
+    <link rel="stylesheet" href="css/huisstijl.css?v=36" />
+    <script src="js/site.js?v=36" defer></script>
+    <link rel="stylesheet" href="css/home.css?v=36" />
   </head>
 <body>
 <a class="rn-skip" href="#inhoud">Naar de inhoud</a>
@@ -255,9 +255,11 @@
         </div>
       </fieldset>
       <div class="rn-veld"><label class="label" for="hf-naam">Naam</label><input id="hf-naam" name="naam" type="text" autocomplete="name" placeholder="Voor- en achternaam" required></div>
-      <div class="rn-veld"><label class="label" for="hf-email">E-mailadres</label><input id="hf-email" name="email" type="email" autocomplete="email" placeholder="uw.email@bedrijf.nl" required></div>
-      <div class="rn-veld"><label class="label" for="hf-telefoon">Telefoonnummer</label><input id="hf-telefoon" name="telefoonnummer" type="tel" autocomplete="tel" placeholder="Uw telefoonnummer" required></div>
-      <div class="rn-veld"><label class="label" for="hf-bericht">Uw vraag <span class="rn-hf-optioneel">(optioneel)</span></label><textarea id="hf-bericht" name="bericht" rows="2" placeholder="Bijvoorbeeld: 12 medewerkers en een eigen werkplaats"></textarea></div>
+      <div class="rn-hf-rij">
+        <div class="rn-veld"><label class="label" for="hf-email">E-mailadres</label><input id="hf-email" name="email" type="email" autocomplete="email" placeholder="uw.email@bedrijf.nl" required></div>
+        <div class="rn-veld"><label class="label" for="hf-telefoon">Telefoon</label><input id="hf-telefoon" name="telefoonnummer" type="tel" autocomplete="tel" placeholder="06 …" required></div>
+      </div>
+      <div class="rn-veld"><label class="label" for="hf-bericht">Uw vraag <span class="rn-hf-optioneel">(optioneel)</span></label><textarea id="hf-bericht" name="bericht" rows="1" placeholder="Bijv. 12 medewerkers, eigen werkplaats"></textarea></div>
       <button class="rn-btn rn-btn-primary" type="submit">Verstuur<svg viewBox="0 0 24 24" class="rn-pijl" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <p class="rn-hf-noot">U hoort binnen 2 werkdagen van mij.</p>
     </form>

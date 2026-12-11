@@ -1096,3 +1096,33 @@ html:not(.js) .rn-nav-groep:focus-within .rn-nav-menu { opacity: 1; visibility: 
 @media (max-width: 1000px) { html.js .rn-nav .rn-nav-cta { box-sizing: border-box; width: 100%; max-width: 100%; align-self: stretch; margin-left: 0; margin-right: 0; } }
 @media (max-width: 1000px) { html.js .rn-nav { width: auto; box-sizing: border-box; } }
 @media (max-width: 1000px) { html.js .rn-nav { z-index: 60; } body:has(.rn-menu-open) .rn-chat { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+/* Homepage-hero: altijd in één scherm, ook op laptops met weinig hoogte */
+@media (min-width: 961px) {
+  .rn-hf-kader { min-height: max(560px, calc(100svh - 84px)); padding-top: clamp(24px, 5svh, 64px); padding-bottom: clamp(24px, 5svh, 48px); align-items: end; }
+  .rn-hf-titel.rn-ha-titel { font-size: clamp(36px, min(4.7vw, 8.4svh), 70px); }
+  .rn-hf-intro { margin-top: clamp(14px, 2.4svh, 24px); }
+  .rn-hf-knop { margin-top: clamp(16px, 3svh, 32px); }
+  .rn-hf-form { padding: 20px 22px; }
+  .rn-hf-form-titel { font-size: 22px; margin-bottom: 12px; }
+  .rn-hf-form .rn-segment { margin-bottom: 12px; }
+  .rn-hf-form .rn-veld { gap: 4px; margin-bottom: 10px; }
+  .rn-hf-form .rn-veld input { min-height: 44px; padding: 8px 12px; }
+  .rn-hf-form .rn-veld textarea { min-height: 52px; padding: 10px 12px; resize: vertical; }
+  .rn-hf-form button { min-height: 50px; margin-top: 4px; }
+  .rn-hf-noot { margin-top: 8px; }
+}
+.rn-hf-rij { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 10px; }
+@media (max-width: 380px) { .rn-hf-rij { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+@media (min-width: 961px) and (max-height: 720px) {
+  .rn-hf-noot { display: none; }
+  .rn-hf-form-titel { font-size: 20px; }
+  .rn-hf-form .rn-veld input { min-height: 42px; }
+  .rn-hf-form .rn-veld textarea { min-height: 44px; }
+}
+/* Keuzeblok in de hero-kaart: drie opties passen altijd binnen de kaart */
+.rn-hf-form .rn-segment-opties { min-width: 0; }
+.rn-hf-form .rn-segment-opties label { flex: 1 1 0; min-width: 0; padding: 0 6px; font-size: 15px; white-space: nowrap; }
+.rn-hf-form .rn-veld textarea { font-size: 15px; }
+@media (min-width: 961px) and (max-width: 1300px) { .rn-hf-form .rn-segment-opties label { font-size: 14px; padding: 0 4px; } }
+.rn-hf-form .rn-segment-opties label { min-width: 0 !important; justify-content: center; text-align: center; }
